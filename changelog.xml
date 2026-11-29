@@ -134,7 +134,7 @@
 &lt;p&gt;この変更は、詳細な使用状況レポート、AI使用状況レポート、およびプレミアムリクエスト使用状況レポート（GitHub REST APIで作成したエクスポートを含む）に適用されます。概要使用状況レポートは変更されません。&lt;/p&gt;
 &lt;p&gt;これらの変更は、すべてのGitHub Enterprise Cloudアカウントタイプと、GitHub Team上のスタンドアロン組織に適用されます。&lt;/p&gt;
 &lt;h3 id=&quot;what-you-need-to-do&quot; id=&quot;what-you-need-to-do&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#what-you-need-to-do&quot;&gt;あなたがすべきこと&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;スクリプトやツールがこれらのレポートを列位置で読み取っている場合は、12月1日までにヘッダー名で列を読み取るように更新してください。&lt;/p&gt;
+&lt;p&gt;スクリプトやツールがこれらのレポートを列位置で読み取っている場合は、12月1日までにヘッダー名で列を読み込むように更新してください。&lt;/p&gt;
 &lt;h3 id=&quot;whats-changing&quot; id=&quot;whats-changing&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#whats-changing&quot;&gt;何が変わるのか&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;code&gt;user_id&lt;/code&gt;列には、ボットアカウントを含む、使用状況を生成したアカウントのIDが含まれます。アカウントに関連付けられていない使用状況の場合は、この列は空になります。この列では、次のことが可能です。&lt;/p&gt;
 &lt;ul&gt;
