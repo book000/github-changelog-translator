@@ -1,232 +1,187 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/"><channel><title>Archive: 2026 - GitHub Changelog</title><atom:link href="https://github.blog/changelog/feed/" rel="self" type="application/rss+xml"></atom:link><link>https://github.blog/changelog/</link><description>Updates, ideas, and inspiration from GitHub to help developers build and design software.</description><lastBuildDate>Mon, 30 Nov 2026 23:06:02 +0000</lastBuildDate><language>en-US</language><sy:updatePeriod>hourly</sy:updatePeriod><sy:updateFrequency>1</sy:updateFrequency><generator>https://wordpress.org/?v=7.1.5</generator><image><url>https://github.blog/wp-content/uploads/2019/01/cropped-github-favicon-512.png?fit=32%2C32</url><title>Archive: 2026 - GitHub Changelog</title><link>https://github.blog/changelog/</link><width>32</width><height>32</height></image><site xmlns="com-wordpress:feed-additions:1">153214340</site><item><title>OAuthおよびGitHubアプリにおけるリダイレクトURIフラグメントの非推奨化</title><link>https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps</link><dc:creator>Allison</dc:creator><pubDate>Mon, 30 Nov 2026 23:04:03 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps</guid><description>&lt;p&gt;Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app&amp;#8217;s callback URL includes a fragment, remove it now&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps&quot;&gt;Deprecating redirect URI fragments for OAuth and GitHub Apps&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt; 2027年2月1日より、GitHubはURLフラグメントを含むリダイレクトURIを使用するOAuth認証リクエストを拒否します。アプリのコールバックURLにフラグメントが含まれている場合は、不具合を避けるため、今すぐ削除してください。&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"><channel><title>GitHub Changelog</title><atom:link href="https://blog.github.com/changelog/feed/" rel="self" type="application/rss+xml"></atom:link><link>https://blog.github.com/changelog/</link><description>Updates, ideas, and inspiration from GitHub to help developers build and design software.</description><lastBuildDate>Wed, 02 Dec 2026 18:22:05 +0000</lastBuildDate><language>en-US</language><sy:updatePeriod>hourly</sy:updatePeriod><sy:updateFrequency>1</sy:updateFrequency><item><title>AI使用状況REST APIにおけるモデルごとのトークン内訳</title><link>https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/</link><pubDate>Wed, 02 Dec 2026 18:22:05 +0000</pubDate><category domain="changelog-type">Improvement</category><category domain="changelog-label">Copilot</category><category domain="changelog-label">Account Management</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api</guid><description>&lt;p&gt;You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/&quot;&gt;Per-model token breakdown in the AI usage REST API&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;GitHub REST API から、AI クレジットの背後にあるトークンのモデルごとの内訳を取得できるようになりました。以下の AI クレジット使用状況エンドポイントはトークン数を返します。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;エンタープライズ: &lt;code&gt;GET /enterprises/{enterprise}/settings/billing/ai_credit/usage&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;組織: &lt;code&gt;GET /organizations/{org}/settings/billing/ai_credit/usage&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;ユーザー: &lt;code&gt;GET /users/{username}/settings/billing/ai_credit/usage&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;各使用項目には、価格や割引調整なしの生トークン数が6個含まれています。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt; &lt;code&gt;tokenInput&lt;/code&gt; ：モデルに送信される入力トークン&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;tokenOutput&lt;/code&gt; ：モデルによって生成された出力トークン&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;tokenImageInput&lt;/code&gt; ：モデルに送信される画像入力トークン&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;tokenImageOutput&lt;/code&gt; ：モデルによって生成された画像出力トークン&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;tokenCacheRead&lt;/code&gt; ：モデルによって読み取られたキャッシュされたトークン&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;tokenCacheWrite&lt;/code&gt; ：拡張キャッシュの作成を除き、キャッシュに書き込まれたトークン&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;これらのカウントはAI使用状況レポートと同じ定義を使用しているため、レポートをダウンロードすることなく、トークンの詳細情報を独自のダッシュボードやツールに取り込むことができます。また、期間、ユーザー、モデルなど、エンドポイントの既存のフィルタも尊重されます。&lt;/p&gt;
+&lt;p&gt;既にエンタープライズ、組織、またはユーザーのエンドポイントを使用している場合、新しいフィールドは権限の変更なしにレスポンスに表示されます。トークン数は、Copilot BusinessおよびCopilot Enterpriseの管理者、ならびにCopilot for individualsのすべてのユーザーが利用できます。&lt;/p&gt;
+&lt;p&gt;トークン数のカウントは通常、2026年12月1日から開始されます。早期アクセスをご利用のお客様は、それ以前のデータの一部が利用できる場合があります。キャプチャ開始前の期間については、トークンフィールドには&lt;code&gt;0&lt;/code&gt;表示されます。それ以前のトークンの詳細を確認するには、請求設定のAI使用状況ページからAI使用状況レポートをダウンロードしてください。&lt;/p&gt;
+&lt;p&gt;詳細については、&lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/rest/billing/usage&quot;&gt;企業向け課金利用状況REST APIドキュメント&lt;/a&gt;、&lt;a href=&quot;https://docs.github.com/rest/billing/usage&quot;&gt;および組織・個人アカウント向け課金利用状況REST APIドキュメントを&lt;/a&gt;参照してください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/&quot;&gt;AI使用REST APIにおけるモデルごとのトークン内訳に関する&lt;/a&gt;記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>請求利用状況レポートAPIは過去24か月分に限定されます</title><link>https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/</link><pubDate>Wed, 02 Dec 2026 16:31:54 +0000</pubDate><category domain="changelog-type">Announcement</category><category domain="changelog-label">Account Management</category><category domain="changelog-label">Enterprise Management Tools</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months</guid><description>&lt;p&gt;Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/&quot;&gt;Billing usage report API limited to the past 24 months&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;2027年1月1日より、&lt;a href=&quot;https://docs.github.com/rest/billing/usage&quot;&gt;請求利用状況レポート取得&lt;/a&gt;REST APIエンドポイントは、過去24か月分のデータのみを返すようになります。これは、AIクレジットやプレミアムリクエスト利用状況レポートなど、他の請求利用状況レポートエンドポイントのデータ保持期間と一致します。&lt;/p&gt;
+&lt;p&gt;これは、すべてのプランのユーザーと組織、およびデータ所在地の要件を満たす企業を含む、GitHub Enterprise Cloud を利用している企業に影響します。&lt;/p&gt;
+&lt;p&gt; 24か月以上前の利用状況データが必要な場合は、2027年1月1日までにこれらのエンドポイントからデータをエクスポートしてください。&lt;/p&gt;
+&lt;p&gt;この記事&lt;a href=&quot;https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/&quot;&gt;「請求使用状況レポートAPIは過去24か月分に限定」は、&lt;/a&gt; &lt;a href=&quot;https://blog.github.com&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>利用状況レポートにユーザーID列が追加されました。</title><link>https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/</link><pubDate>Wed, 02 Dec 2026 16:07:21 +0000</pubDate><category domain="changelog-type">Improvement</category><category domain="changelog-label">Account Management</category><category domain="changelog-label">Enterprise Management Tools</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column</guid><description>&lt;p&gt;Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it&apos;s empty for us…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/&quot;&gt;Usage reports now include a user ID column&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;&lt;code&gt;username&lt;/code&gt;列を含む使用状況レポートに、ユーザー名列の隣に&lt;code&gt;user_id&lt;/code&gt;列が追加されました。この列には、ボットアカウントを含む、使用状況を生成したアカウントのIDが含まれます。アカウントに関連付けられていない使用状況の場合は、この列は空になります。この列は、以下の目的で使用できます。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt; &lt;code&gt;username&lt;/code&gt;が空欄になっている削除済みアカウントの使用状況を特定します。&lt;/li&gt;
+&lt;li&gt;ユーザーがユーザー名を変更した後も、そのユーザーの利用状況を追跡する。&lt;/li&gt;
+&lt;li&gt;レポートの各行を監査ログ内のイベントと照合してください。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;この変更は、詳細な使用状況レポート、AI使用状況レポート、およびプレミアムリクエスト使用状況レポート（GitHub REST APIで作成したエクスポートを含む）に適用されます。概要使用状況レポートは変更されていません。&lt;/p&gt;
+&lt;p&gt;これらの変更は、すべてのGitHub Enterprise Cloudアカウントタイプと、GitHub Team上のスタンドアロン組織に適用されます。&lt;/p&gt;
+&lt;p&gt; &lt;code&gt;username&lt;/code&gt;以降のすべての列が右に1つずつ移動しました。スクリプトやツールが列の位置に基づいてこれらのレポートを読み込んでいる場合は、ヘッダー名に基づいて列を読み取るように更新してください。&lt;/p&gt;
+&lt;p&gt;削除されたアカウントの使用状況は、以前のように&lt;code&gt;username&lt;/code&gt;空欄の1行にまとめて表示されるのではなく、別々の行に表示されるようになりました。金額の計算方法は同じですが、各行を個別に四捨五入するため、レポートから合計した金額は、小数点以下の最後の桁で若干異なる場合があります。&lt;/p&gt;
+&lt;p&gt;詳細については、 &lt;a href=&quot;https://docs.github.com/billing/reference/billing-reports#usage-report-fields&quot;&gt;「使用状況レポートのフィールド」&lt;/a&gt;を参照してください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/&quot;&gt;使用状況レポートにユーザーID列が追加されました。&lt;/a&gt;この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>pull_request_targetの適用は12月2日から開始されます</title><link>https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/</link><pubDate>Wed, 02 Dec 2026 13:44:10 +0000</pubDate><category domain="changelog-type">Retired</category><category domain="changelog-label">Actions</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo</guid><description>&lt;p&gt;Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/&quot;&gt;pull_request_target enforcement begins December 2&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;2026年12月2日（水）より、GitHub Actionsは、該当するGitHub Actionsイベントポリシーで明示的に許可されていない限り、影響を受ける公開リポジトリにおいて、デフォルトで&lt;code&gt;pull_request_target&lt;/code&gt;ワークフローをブロックします。&lt;/p&gt;
+&lt;p&gt;これは&lt;a href=&quot;https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/&quot;&gt;、11月2日に発表した&lt;/a&gt;変更内容に関するリマインダーです。施行日は変更されていません。&lt;/p&gt;
+&lt;p&gt; &lt;code&gt;pull_request_target&lt;/code&gt;によってトリガーされるワークフローは、ベースリポジトリのコンテキストで実行され、そのシークレットにアクセスできます。そのコンテキストでフォークから信頼できないコードを実行すると、シークレットが漏洩したり、ビルドパイプラインが危険にさらされたりする可能性があります。&lt;/p&gt;
+&lt;p&gt;プライベートリポジトリおよび内部リポジトリは影響を受けず、既に設定済みの該当するイベントポリシーは引き続き適用されます。&lt;/p&gt;
+&lt;p&gt;フォークからのプルリクエストに対応するワークフローを管理している場合は、&lt;strong&gt;ポリシー&lt;/strong&gt;のインサイトでブロックされたワークフロー実行を確認してください。影響を受けたワークフローを更新して、必要に応じて&lt;code&gt;pull_request&lt;/code&gt;などのより安全なイベントを使用するようにしてください。ワークフローで&lt;code&gt;pull_request_target&lt;/code&gt;が必要な場合は、該当する GitHub Actions イベント ポリシーを作成または更新して、明示的に許可してください。ポリシーの適用範囲を特定のワークフロー ファイルに限定できます。ワークフローが、シークレットや特権トークンへのアクセス権を持つ信頼できないプルリクエスト コードを実行しないことを確認してから、イベントを許可してください。&lt;/p&gt;
+&lt;p&gt;この変更は、GitHub Free、GitHub Team、およびGitHub Enterprise Cloud上の対象となる公開リポジトリに適用されます。&lt;/p&gt;
+&lt;p&gt;詳細については、 &lt;a href=&quot;https://docs.github.com/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target&quot;&gt;pull_request_target のデフォルト ポリシー&lt;/a&gt;、&lt;a href=&quot;https://docs.github.com/actions/how-tos/administer/control-workflow-execution&quot;&gt;イベント ポリシーの設定方法、およびポリシー インサイトの表示方法を&lt;/a&gt;参照してください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/&quot;&gt;「pull_request_target の適用が 12 月 2 日に開始」という&lt;/a&gt;記事が&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>対象組織モデルのルールが閉鎖される</title><link>https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/</link><pubDate>Tue, 01 Dec 2026 22:10:45 +0000</pubDate><category domain="changelog-type">Retired</category><category domain="changelog-label">Enterprise Management Tools</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview</guid><description>&lt;p&gt;We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/&quot;&gt;Targeted organization model rules are closing down&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;github.comおよびGHE.comにおけるCopilot BusinessおよびCopilot Enterprise向けのターゲット組織モデルルールのプレビュー版の提供を終了いたします。Copilotのターゲットモデルルールのサポートは2027年1月12日に終了します。&lt;/p&gt;
+&lt;h3 id=&quot;key-dates&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-key-dates&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/#key-dates&quot;&gt;重要な日程&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;2026年12月1日：対象モデルルールを使用していない企業は、対象モデルルールの使用を開始できなくなります。&lt;/li&gt;
+&lt;li&gt; 2027年1月12日：GitHubは残りのルールをすべて移行し、この機能を削除します。 &lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;what-github-will-do-on-january-12-2027&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-what-github-will-do-on-january-12-2027&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/#what-github-will-do-on-january-12-2027&quot;&gt;GitHubが2027年1月12日に行うこと&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;ユーザーが中断なく同じモデルにアクセスし続けられるよう、移行プランを設計しました。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;モデルを有効にするルールごとに、GitHub はそのルールで指定された各組織において、そのモデルを「有効」に設定します。&lt;/li&gt;
+&lt;li&gt;企業がそのモデルを無効にした場合、GitHub は企業設定を「組織に決定させる」に設定し、他のすべての組織でそのモデルを無効に設定します。&lt;/li&gt;
+&lt;li&gt; GitHubはその後、モデルをオプションにするルールを含む、すべてのルールを削除します。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; 2027年1月12日より前に移行するには、各組織のモデル設定でモデルを設定するか、エンタープライズモデル設定を変更してください。その後、ルールを削除してください。&lt;/p&gt;
+&lt;p&gt;エンタープライズチームモードのプレビュー版をモデルポリシーに使用している場合、現在、対象とするモデルルールは適用されません。特に何もする必要はありません。既存のルールを移行するには、2027年1月12日より前にエンタープライズチームモードをオフにする必要があります。この日付以降にGitHubがこれらのルールを削除します。この日付以降にエンタープライズチームモードをオフにした場合、GitHubはユーザーのモデルアクセスを可能な限り復元します。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-availability-of-default-models#granting-access-to-enterprise-teams-opt-in-preview&quot;&gt;Copilotのモデルポリシー&lt;/a&gt;について詳しくはこちらをご覧ください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/&quot;&gt;ターゲット組織モデルのルールが閉鎖されますという&lt;/a&gt;記事が&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub Blog&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>GitHubプラットフォームの今後の制限は、顧客体験を保護します</title><link>https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/</link><pubDate>Tue, 01 Dec 2026 21:10:28 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Platform Governance</category><category domain="changelog-label">Enterprise Management Tools</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience</guid><description>&lt;p&gt;Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/&quot;&gt;Upcoming GitHub platform limits protect the customer experience&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;&lt;strong&gt;2027年1月5日&lt;/strong&gt;より、GitHubは主要なエンタープライズおよび組織向け機能にプラットフォーム制限を導入します。これらの制限は、プラットフォームの安定性、可用性、およびパフォーマンスを維持することを目的としています。&lt;/p&gt;
+&lt;p&gt; GitHubは、お客様が期待する信頼性の高いエクスペリエンスを提供しながら、プラットフォームのセキュリティを維持することに尽力しています。プラットフォームの利用が拡大するにつれ、これらの境界設定は、すべてのお客様にとってプラットフォームの信頼性と拡張性に影響を与える可能性のある例外的なケースを防止するのに役立ちます。&lt;/p&gt;
+&lt;h3 id=&quot;limits-taking-effect&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-limits-taking-effect&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/#limits-taking-effect&quot;&gt;制限が発効する&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table aria-labelledby=&quot;limits-taking-effect&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;能力&lt;/th&gt;&lt;th align=&quot;right&quot; scope=&quot;col&quot;&gt;ソフトリミット&lt;/th&gt;&lt;th align=&quot;right&quot; scope=&quot;col&quot;&gt;ハードリミット&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;組織あたりのユーザー数&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;25,000&lt;/td&gt;&lt;td align=&quot;right&quot;&gt; 50,000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;組織ごとのチーム数&lt;/td&gt;&lt;td align=&quot;right&quot;&gt;25,000&lt;/td&gt;&lt;td align=&quot;right&quot;&gt; 50,000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;企業ごとの組織数（GitHub Enterprise Cloud）&lt;/td&gt;&lt;td align=&quot;right&quot;&gt; 500&lt;/td&gt;&lt;td align=&quot;right&quot;&gt; 1,000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;企業あたりのユーザー数（GitHub Enterprise Cloud）&lt;/td&gt;&lt;td align=&quot;right&quot;&gt; 50,000&lt;/td&gt;&lt;td align=&quot;right&quot;&gt; 10万&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3 id=&quot;how-the-limits-work&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-how-the-limits-work&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/#how-the-limits-work&quot;&gt;制限の仕組み&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;組織や企業がソフトリミットに近づくと、管理者は製品内のバナーを確認したり、ガイダンス付きのメール通知を受け取ったりします。 
+&lt;img alt=&quot;組織がソフトリミットに達したときに製品内警告バナーが表示されます&quot; src=&quot;https://blog.github.com/media/changelog/upcoming-github-platform-updates-to-protect-the-customer-experience/image-1.png&quot;&gt;&lt;/p&gt;
+&lt;p&gt;上限に達した場合でも、既存の組織、ユーザー、チーム、リソースは削除されませんが、メンバーの追加や組織の作成など、使用量を増加させる可能性のある操作は、使用量が該当する上限を下回るまでブロックされる場合があります。 
+&lt;img alt=&quot;組織がハードリミットに達したときに表示される製品内エラーバナー&quot; src=&quot;https://blog.github.com/media/changelog/upcoming-github-platform-updates-to-protect-the-customer-experience/image-2.png&quot;&gt;&lt;/p&gt;
+&lt;p&gt;監査ログには、ソフトリミットとハードリミットに達した際の記録が残るため、しきい値に達した日時を明確に把握できます。 
+&lt;img alt=&quot;監査ログは、組織ごとのチームがソフトリミットに達したときに記録されます。&quot; src=&quot;https://blog.github.com/media/changelog/upcoming-github-platform-updates-to-protect-the-customer-experience/image-3.png&quot;&gt;&lt;/p&gt;
+&lt;p&gt;これらの変更が発効する時点で既に標準制限を超えている組織や企業に対しては、GitHubは現在の使用状況に基づいてカスタム制限を設定する場合があります。これらの制限を超えているお客様については、アカウントチームがお客様と協力して、使用が中断されないようサポートいたします。&lt;/p&gt;
+&lt;p&gt;これらの変更は、github.com の無料、チーム、エンタープライズ クラウド プラン、およびデータが常駐する ghe.com エンタープライズ クラウド プランに適用されますが、GitHub Enterprise Server には適用されません。&lt;/p&gt;
+&lt;p&gt;詳細については、 &lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/organizations/managing-organization-settings/organization-and-enterprise-account-limits&quot;&gt;企業および組織チームの制限&lt;/a&gt;に関するドキュメントを参照してください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/&quot;&gt;GitHubの今後のプラットフォーム制限は顧客体験を保護するものです&lt;/a&gt;。この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>GitHubコマンドパレットを再構築しました</title><link>https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/</link><pubDate>Tue, 01 Dec 2026 20:08:10 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Ecosystem and Accessibility</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available</guid><description>&lt;p&gt;GitHub&apos;s command palette has been rebuilt from the ground up, and it&apos;s now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/&quot;&gt;The GitHub command palette, rebuilt&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;GitHubのコマンドパレットがゼロから再構築され、一般公開されました。5年間の機能プレビューを経て、再構築されたパレットは、キーボード操作を優先したナビゲーションと検索機能をすべての人に提供するとともに、長年のアクセシビリティ上の障壁を解消しています。&lt;/p&gt;
+&lt;p&gt;リポジトリ、課題、プルリクエストを探すためにメニューを繰り返しクリックしていた場合、コマンドパレットを使えば、キーボード操作だけでより速く目的の箇所を見つけることができます。また、今回の再構築では、以前のバージョンでスクリーンリーダーやキーボードのみでの操作を困難にしていたアクセシビリティ上の問題も解消されています。&lt;/p&gt;
+&lt;p&gt;再構築されたコマンドパレットを使用すると、次のことが可能になります。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;リポジトリ、ユーザー、組織、課題、プルリクエスト、ファイル、プロジェクト、ディスカッション、チームを横断してナビゲートおよび検索できます。&lt;/li&gt;
+&lt;li&gt;コマンドモード（ &lt;code&gt;&gt;&lt;/code&gt; ）に切り替えると、キーボードから手を離さずにテーマを変更したり、課題やリポジトリを作成したり、その他の操作を実行したりできます。&lt;/li&gt;
+&lt;li&gt;検索結果のURLをコピーしたり、結果を新しいタブで開いたり、検索範囲をリポジトリ、所有者、またはGitHub全体に絞り込むことができます。&lt;/li&gt;
+&lt;li&gt;コマンドパレットを開く際に使用するキーボードショートカットをカスタマイズします。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; GitHub.com 上のどこからでも、 &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;K&lt;/kbd&gt; (Windows/Linux) または&lt;kbd&gt;Command&lt;/kbd&gt; + &lt;kbd&gt;K&lt;/kbd&gt; (Mac) を押すとコマンドパレットを開くことができます。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://docs.github.com/get-started/accessibility/github-command-palette&quot;&gt;GitHubコマンドパレットの使い方&lt;/a&gt;、ショートカットのカスタマイズ方法などについて詳しくはこちらをご覧ください。&lt;/p&gt;
+&lt;p&gt;ご質問やご意見がございましたら、&lt;a href=&quot;https://github.com/orgs/community/discussions/214381&quot;&gt;コミュニティディスカッション&lt;/a&gt;にコメントをお寄せください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/&quot;&gt;GitHub コマンドパレットの再構築に関する記事が、&lt;/a&gt; &lt;a href=&quot;https://blog.github.com&quot;&gt;GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>OAuthおよびGitHubアプリにおけるリダイレクトURIフラグメントの非推奨化</title><link>https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/</link><pubDate>Mon, 30 Nov 2026 23:04:03 +0000</pubDate><category domain="changelog-type">Retired</category><category domain="changelog-label">Application Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps</guid><description>&lt;p&gt;Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/&quot;&gt;Deprecating redirect URI fragments for OAuth and GitHub Apps&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;2027年2月1日より、GitHubはURLフラグメントを含むリダイレクトURIを使用するOAuth認証リクエストを拒否します。アプリのコールバックURLにフラグメントが含まれている場合は、不具合を避けるため、今すぐ削除してください。&lt;/p&gt;
 &lt;p&gt;フラグメントを含むリダイレクトURIはOAuth 2.0仕様（ &lt;a href=&quot;https://www.rfc-editor.org/info/rfc6749/&quot;&gt;RFC 6749セクション3.1.2.3&lt;/a&gt;準拠）の一部ではなく、リダイレクト中にフラグメントを使用して認証コードやトークンを傍受できるため、セキュリティリスクが生じます。GitHubアプリまたはOAuthアプリで&lt;code&gt;#&lt;/code&gt;フラグメントを含むコールバックURLを登録している場合、これらの変更の影響を受けます。&lt;/p&gt;
 &lt;p&gt;非推奨化が実施されると、開発者はURLフラグメントを含むリダイレクトURIを登録または使用できなくなります。それまでの間、アプリの設定に警告が表示され、アプリ経由でログインするユーザーには注意メッセージが表示されます。 &lt;/p&gt;
-&lt;p&gt;&lt;img decoding=&quot;async&quot; alt=&quot;アプリがURLフラグメントを含むリダイレクトURIを使用している場合、アプリの設定で開発者に警告が表示されます。&quot; src=&quot;https://github.com/user-attachments/assets/3ea716c6-3782-4e12-adcb-bacb1aab4023&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://blog.github.com/media/changelog/deprecating-redirect-uri-fragments-for-oauth-and-github-apps/3ea716c6-3782-4e12-adcb-bacb1aab4023.png&quot; alt=&quot;アプリがURLフラグメントを含むリダイレクトURIを使用している場合、アプリの設定で開発者に警告が表示されます。&quot;&gt;&lt;/p&gt;
 &lt;p&gt;これらの変更は、github.comの無料プラン、チームプラン、エンタープライズプランのすべてに適用され、GitHub Enterprise Serverには適用されません。&lt;/p&gt;
 &lt;p&gt; GitHub Apps および&lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#redirect-urls&quot;&gt;OAuth アプリ&lt;/a&gt;&lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/apps/creating-github-apps/registering-a-github-app/about-the-user-authorization-callback-url&quot;&gt;におけるユーザー認証コールバック URL の&lt;/a&gt;詳細については、こちらをご覧ください。&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps&quot;&gt;OAuth および GitHub アプリのリダイレクト URI フラグメントの非推奨化に関する&lt;/a&gt;記事は、 &lt;a href=&quot;https://github.blog&quot;&gt;GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Retired</category><category domain="changelog-label">application security</category><post-id xmlns="com-wordpress:feed-additions:1">100577</post-id></item><item><title>Claude Opus 4.8 (fast) は2026年11月30日に非推奨となりました。</title><link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link><dc:creator>Allison</dc:creator><pubDate>Mon, 30 Nov 2026 21:12:27 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</guid><description>&lt;p&gt;As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026&quot;&gt;Claude Opus 4.8 (fast) deprecated on November 30, 2026&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt;本日2026年11月30日をもって、GitHub Copilotのすべての機能（Copilot Chat、インライン編集、質問モード、エージェントモード、コード補完など）において、Claude Opus 4.8（高速版）のサポートを終了しました。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/&quot;&gt;OAuth および GitHub アプリのリダイレクト URI フラグメントの非推奨化に関する&lt;/a&gt;記事は、 &lt;a href=&quot;https://blog.github.com&quot;&gt;GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>Claude Opus 4.8 (fast) は2026年11月30日に非推奨となりました。</title><link>https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/</link><pubDate>Mon, 30 Nov 2026 21:12:27 +0000</pubDate><category domain="changelog-type">Retired</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</guid><description>&lt;p&gt;As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/&quot;&gt;Claude Opus 4.8 (fast) deprecated on November 30, 2026&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;本日2026年11月30日をもって、GitHub Copilotのすべての機能（Copilot Chat、インライン編集、質問モード、エージェントモード、コード補完など）において、Claude Opus 4.8（高速版）のサポートを終了しました。&lt;/p&gt;
 &lt;p&gt;この変更は、Anthropic社が当該モデルへのアクセスを終了することを決定したことに伴うものです。Claude Opus 4.8 (fast) は、Copilotのモデル選択画面で利用できなくなりました。 &lt;/p&gt;
-&lt;div data-target=&quot;content-table-wrap.container&quot; class=&quot;content-table-wrap&quot;&gt;&lt;content-table-wrap&gt;&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;モデル&lt;/th&gt;
-&lt;th&gt;廃止日&lt;/th&gt;
-&lt;th&gt;代替案の提案&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;クロード 作品4.8（速いテンポ）&lt;/td&gt;
-&lt;td&gt; 2026年11月30日&lt;/td&gt;
-&lt;td&gt;最新のクロード・オーパスモデル&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;&lt;/content-table-wrap&gt;&lt;/div&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;モデル&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;廃止日&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;代替案の提案&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;クロード 作品4.8（速いテンポ）&lt;/td&gt;&lt;td&gt; 2026年11月30日&lt;/td&gt;&lt;td&gt;最新のクロード・オーパスモデル&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
 &lt;p&gt;サポートされているモデルを使用するように、ワークフローと統合を更新してください。デフォルトモデルの有効化設定では、管理者がグローバルデフォルトを無効にするか、モデルを明示的に無効にしない限り、Copilot EnterpriseおよびCopilot Businessのお客様に対して、推奨される代替モデルが自動的に有効になります。グローバルデフォルトを無効にしている場合は、Copilot設定のモデルポリシーから代替モデルへのアクセスを有効にできます。&lt;/p&gt;
 &lt;p&gt;有効化すると、サポートされているGitHub CopilotエクスペリエンスのCopilot Chatモデルセレクターに、該当モデルが表示されるようになります。非推奨モデルを削除する操作は不要です。&lt;/p&gt;
 &lt;p&gt; GitHub Enterpriseをご利用のお客様で、ご質問やご不明な点がある場合は、担当のアカウントマネージャーまでお問い合わせください。&lt;/p&gt;
-&lt;h3 id=&quot;share-your-feedback&quot; id=&quot;share-your-feedback&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#share-your-feedback&quot;&gt;ご意見をお聞かせください&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;Copilotで利用可能なモデルの詳細については、 &lt;a href=&quot;https://docs.github.com/copilot/reference/ai-models/supported-models?utm_source=model-release-announcement&amp;utm_medium=changelog&amp;utm_campaign=newmodels&quot;&gt;モデルに関するドキュメント&lt;/a&gt;をご覧ください。今すぐCopilotを使い始めましょう。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.com/orgs/community/discussions/categories/copilot-conversations?utm_source=model-release-announcement&amp;utm_medium=changelog&amp;utm_campaign=newmodels&quot;&gt;GitHubコミュニティに&lt;/a&gt;参加して、フィードバックを共有しましょう。&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026&quot;&gt;Claude Opus 4.8 (fast) は 2026 年 11 月 30 日に非推奨に&lt;/a&gt;なりました。この記事は&lt;a href=&quot;https://github.blog&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Retired</category><category domain="changelog-label">copilot</category><post-id xmlns="com-wordpress:feed-additions:1">100558</post-id></item><item><title>JetBrains向けGitHub Copilotにおける自動化機能など</title><link>https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</link><dc:creator>Allison</dc:creator><pubDate>Mon, 30 Nov 2026 19:59:59 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</guid><description>&lt;p&gt;This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What&amp;#8217;s new&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains&quot;&gt;Automation and more in GitHub Copilot for JetBrains&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt;今回のアップデートにより、JetBrains向けGitHub Copilotに自動化機能、モデルオプションの拡充、変更レビュー機能の拡張が追加されます。また、設定画面の操作性が向上し、チャットセッションの信頼性も高まります。&lt;/p&gt;
-&lt;h2 id=&quot;whats-new&quot; id=&quot;whats-new&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#whats-new&quot;&gt;新着情報&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;h3 id=&quot;automation-preview&quot; id=&quot;automation-preview&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#automation-preview&quot;&gt;自動化（プレビュー）&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;h3 id=&quot;share-your-feedback&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-share-your-feedback&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/#share-your-feedback&quot;&gt;ご意見をお聞かせください&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Copilotで利用可能なモデルの詳細については、 &lt;a href=&quot;https://docs.github.com/copilot/reference/ai-models/supported-models?utm_source=model-release-announcement&amp;#x26;utm_medium=changelog&amp;#x26;utm_campaign=newmodels&quot;&gt;モデルに関するドキュメント&lt;/a&gt;をご覧ください。今すぐCopilotを使い始めましょう。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://github.com/orgs/community/discussions/categories/copilot-conversations?utm_source=model-release-announcement&amp;#x26;utm_medium=changelog&amp;#x26;utm_campaign=newmodels&quot;&gt;GitHubコミュニティに&lt;/a&gt;参加して、フィードバックを共有しましょう。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/&quot;&gt;Claude Opus 4.8 (fast) は 2026 年 11 月 30 日に非推奨に&lt;/a&gt;なりました。この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>JetBrains向けGitHub Copilotにおける自動化機能など</title><link>https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/</link><pubDate>Mon, 30 Nov 2026 19:59:59 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</guid><description>&lt;p&gt;This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/&quot;&gt;Automation and more in GitHub Copilot for JetBrains&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;今回のアップデートにより、JetBrains向けGitHub Copilotに自動化機能、モデルオプションの拡充、変更レビュー機能の拡張が追加されます。また、設定画面の操作性が向上し、チャットセッションの信頼性も高まります。&lt;/p&gt;
+&lt;h2 id=&quot;whats-new&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-what-s-new&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#whats-new&quot;&gt;新着情報&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id=&quot;automation-preview&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-automation-preview&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#automation-preview&quot;&gt;自動化（プレビュー）&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt; Copilot for JetBrainsでは、自動化されたタスクを作成し、定期的なスケジュールで実行できるようになりました。 &lt;/p&gt;
-&lt;p&gt;&lt;img decoding=&quot;async&quot; alt=&quot;Copilot for JetBrainsでスケジュールされたタスクを設定する&quot; src=&quot;https://github.com/user-attachments/assets/3b19c419-c7ad-4164-ab01-1c2e2360cbfc&quot;&gt;&lt;/p&gt;
-&lt;h3 id=&quot;more-model-options-for-copilot-agent&quot; id=&quot;more-model-options-for-copilot-agent&quot; &gt; &lt;a class=&quot;heading-link&quot; href=&quot;#more-model-options-for-copilot-agent&quot;&gt;Copilotエージェントのモデルオプションがさらに増えました&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;img src=&quot;https://blog.github.com/media/changelog/automation-and-more-in-github-copilot-for-jetbrains/3b19c419-c7ad-4164-ab01-1c2e2360cbfc.gif&quot; alt=&quot;Copilot for JetBrainsでスケジュールされたタスクを設定する&quot;&gt;&lt;/p&gt;
+&lt;h3 id=&quot;more-model-options-for-copilot-agent&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-more-model-options-for-copilot-agent&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#more-model-options-for-copilot-agent&quot;&gt;Copilotエージェントのモデルオプションがさらに増えました&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;CopilotエージェントでMicrosoft FoundryおよびAzure OpenAIモデルを設定し、思考プロセスを選択できます。カスタムエージェントは、優先リストから利用可能な最初のモデルを自動的に使用するようになりました。 &lt;/p&gt;
-&lt;p&gt;&lt;img decoding=&quot;async&quot; alt=&quot;Microsoft FoundryとAzure OpenAIのモデル設定&quot; src=&quot;https://github.com/user-attachments/assets/d0119e7e-0a7d-4805-a620-6b7f0246ff2a&quot;&gt;&lt;/p&gt;
-&lt;h3 id=&quot;continue-your-github-copilot-app-sessions-in-intellij-idea&quot; id=&quot;continue-your-github-copilot-app-sessions-in-intellij-idea&quot; &gt; &lt;a class=&quot;heading-link&quot; href=&quot;#continue-your-github-copilot-app-sessions-in-intellij-idea&quot;&gt;IntelliJ IDEAでGitHub Copilotアプリのセッションを継続してください。&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;img src=&quot;https://blog.github.com/media/changelog/automation-and-more-in-github-copilot-for-jetbrains/d0119e7e-0a7d-4805-a620-6b7f0246ff2a.png&quot; alt=&quot;Microsoft FoundryとAzure OpenAIのモデル設定&quot;&gt;&lt;/p&gt;
+&lt;h3 id=&quot;continue-your-github-copilot-app-sessions-in-intellij-idea&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-continue-your-github-copilot-app-sessions-in-intellij-idea&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#continue-your-github-copilot-app-sessions-in-intellij-idea&quot;&gt;IntelliJ IDEAでGitHub Copilotアプリのセッションを継続してください。&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt; Copilotアプリからセッションを開くと、IntelliJ IDEAは直接そのセッションに移動するため、中断したところから作業を再開できます。 &lt;/p&gt;
-&lt;p&gt;&lt;img decoding=&quot;async&quot; alt=&quot;IntelliJ IDEAで選択したCopilotアプリセッションを開く&quot; src=&quot;https://github.com/user-attachments/assets/328b88de-8afe-4ea1-a575-65da38e533fa&quot;&gt;&lt;/p&gt;
-&lt;h2 id=&quot;user-experience-enhancements&quot; id=&quot;user-experience-enhancements&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#user-experience-enhancements&quot;&gt;ユーザーエクスペリエンスの向上&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;img src=&quot;https://blog.github.com/media/changelog/automation-and-more-in-github-copilot-for-jetbrains/328b88de-8afe-4ea1-a575-65da38e533fa.gif&quot; alt=&quot;IntelliJ IDEAで選択したCopilotアプリセッションを開く&quot;&gt;&lt;/p&gt;
+&lt;h2 id=&quot;user-experience-enhancements&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-user-experience-enhancements&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#user-experience-enhancements&quot;&gt;ユーザーエクスペリエンスの向上&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;インラインチャットのCopilot Fusionでは、モデルとトークンの詳細がより明確に表示され、モデル選択機能もより信頼性が高くなっています。組織のデフォルトとして設定されたモデルには、 &lt;code&gt;org default&lt;/code&gt;ラベルが表示されます。&lt;/li&gt;
 &lt;li&gt;音声入力設定では、マイク選択範囲が広がり、デバイスと言語の詳細がより鮮明に表示されています。&lt;/li&gt;
 &lt;li&gt;設定ページでは、オプションが専用ページにまとめられるようになりました。&lt;/li&gt;
 &lt;li&gt;完了した思考プロセスとサブエージェントの活動を表示するビューは、起動時に開き、戻ったときにスクロール位置を記憶します。&lt;/li&gt;
 &lt;li&gt;プラグインのアップデート通知には&lt;strong&gt;、「リリースノートを表示」&lt;/strong&gt;リンクが含まれているため、アップデート前に変更点を確認できます。&lt;/li&gt;
-&lt;li&gt;スラッシュコマンドの候補には、コマンドとスキルごとに異なるアイコンが表示されます。検索機能はあいまい一致に対応し、 &lt;code&gt;#&lt;/code&gt;ピッカーは&lt;code&gt;@&lt;/code&gt;や&lt;code&gt;/&lt;/code&gt;ピッカーと同様に、入力時にフィルターを適用します。&lt;/li&gt;
+&lt;li&gt;スラッシュコマンドの候補には、コマンドとスキルにそれぞれ異なるアイコンが表示されます。検索機能はあいまい一致に対応し、 &lt;code&gt;#&lt;/code&gt;ピッカーは&lt;code&gt;@&lt;/code&gt;や&lt;code&gt;/&lt;/code&gt;ピッカーと同様に、入力時にフィルターを適用します。 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id=&quot;quality-improvements&quot; id=&quot;quality-improvements&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#quality-improvements&quot;&gt;品質改善&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;h2 id=&quot;quality-improvements&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-quality-improvements&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#quality-improvements&quot;&gt;品質改善&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;今回のアップデートでは、保存済みのチャット履歴が削除される可能性があった問題、セッション再開時に大規模なセッションが停止する問題、HTTPSプロキシ経由でのサインインがブロックされる問題を修正します。また、バックグラウンドエージェントファイルの変更を追跡しやすくし、ユーザーがページを移動した後に完了したクラウドサンドボックスの返信に対して未読インジケーターを復元します。&lt;/p&gt;
-&lt;h2 id=&quot;changed&quot; id=&quot;changed&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#changed&quot;&gt;変更しました&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;h2 id=&quot;changed&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-changed&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#changed&quot;&gt;変更しました&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;JetBrains IDE 2026.1以降では、JetBrains MCPサーバーとの統合機能が一般提供開始されました。Mavenプロジェクトを開くかインポートすると、自動的に脆弱性チェックが行われ、依存関係の座標がGitHubアドバイザリデータベースに送信されます。&lt;/p&gt;
-&lt;h2 id=&quot;deprecation&quot; id=&quot;deprecation&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#deprecation&quot;&gt;減価償却&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;h2 id=&quot;deprecation&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-deprecation&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#deprecation&quot;&gt;減価償却&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;GitHub Copilotは、JetBrains IDE 2025.2のサポートを終了しました。Copilotのアップデートを引き続き受信するには、2025.3以降にアップグレードしてください。&lt;/p&gt;
-&lt;h2 id=&quot;try-it-out&quot; id=&quot;try-it-out&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#try-it-out&quot;&gt;試してみて&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;h2 id=&quot;try-it-out&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-try-it-out&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#try-it-out&quot;&gt;試してみて&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&quot;https://plugins.jetbrains.com/plugin/17718-github-copilot--your-ai-pair-programmer/versions&quot;&gt;GitHub Copilotプラグインの最新バージョン&lt;/a&gt;をインストールまたはアップデートして、フィードバックをお寄せください。皆様からのご意見は、製品の改良・改善に大変役立ちます。&lt;/p&gt;
-&lt;h2 id=&quot;share-your-feedback&quot; id=&quot;share-your-feedback&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#share-your-feedback&quot;&gt;ご意見をお聞かせください&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;h2 id=&quot;share-your-feedback&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-share-your-feedback&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/#share-your-feedback&quot;&gt;ご意見をお聞かせください&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;皆様からのフィードバックは改善の原動力となります。以下のチャネルを通じて、皆様のご意見をお聞かせください。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;製品内フィードバック&lt;/strong&gt;：IDE内のフィードバックオプションを使用してください。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;フィードバックリポジトリ&lt;/strong&gt;： &lt;a href=&quot;https://github.com/microsoft/copilot-intellij-feedback/issues&quot;&gt;JetBrains IDEs 用 GitHub Copilot の課題&lt;/a&gt;でご意見をお聞かせください。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains&quot;&gt;JetBrains向けGitHub Copilotにおける自動化などに関する&lt;/a&gt;記事は&lt;a href=&quot;https://github.blog&quot;&gt;、GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Release</category><category domain="changelog-label">copilot</category><post-id xmlns="com-wordpress:feed-additions:1">100545</post-id></item><item><title>GitHubコード品質の有効化および無効化に関する修正</title><link>https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes</link><dc:creator>Allison</dc:creator><pubDate>Mon, 30 Nov 2026 19:41:45 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes</guid><description>&lt;p&gt;We&amp;#8217;ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes&quot;&gt;GitHub Code Quality enablement and disablement fixes&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt;組織レベルのGitHubコード品質設定がリポジトリ全体で一貫して適用されないバグを修正しました。これらのバグにより、コード品質をオフにした後も実行されたままになり料金が発生したり、オンにしたはずのリポジトリでコード品質が実行されなかったりする可能性がありました。&lt;/p&gt;
-&lt;p&gt;これらの修正は、GitHub TeamおよびGitHub Enterprise Cloudを利用している組織（データ所在地の要件を満たす企業を含む）のgithub.comに適用されます。&lt;/p&gt;
-&lt;p&gt; 2026年9月24日と29日に、影響を受けるリポジトリを管理者の既存の設定に合わせて更新しました。コード品質機能は引き続きオプトイン方式であり、今回の修正でデフォルトで有効になることはありません。&lt;/p&gt;
-&lt;p&gt;これらの問題がお客様のアカウントに影響を与えた場合は、管理者または請求担当者に詳細をメールでお送りしています。&lt;/p&gt;
-&lt;p&gt;この修正によりアカウント内の他のリポジトリでもコード品質が有効になった場合、ライセンス料および使用量に基づく料金が増加する可能性があります。これにはGitHub Actionsの使用料も含まれます。&lt;/p&gt;
-&lt;p&gt;組織レベルの&lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/code-security/how-tos/maintain-quality-code/enable-code-quality&quot;&gt;コード品質設定&lt;/a&gt;を確認し、組織またはエンタープライズの請求ダッシュボードで使用状況と料金を確認してください。請求の詳細については、 &lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/billing/concepts/product-billing/github-code-quality&quot;&gt;「コード品質の請求」&lt;/a&gt;を参照してください。影響を受けるリポジトリや関連する料金についてご質問がある場合は、 &lt;a href=&quot;https://support.github.com/&quot;&gt;GitHub サポート&lt;/a&gt;にお問い合わせください。 &lt;/p&gt;
-&lt;p&gt;&lt;img decoding=&quot;async&quot; src=&quot;https://github.com/user-attachments/assets/22e459aa-e466-43ec-99f3-f07bb33ccd4c&quot; alt=&quot;社交&quot;&gt;&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes&quot;&gt;GitHub Code Quality の有効化と無効化に関する修正に関する&lt;/a&gt;記事が&lt;a href=&quot;https://github.blog&quot;&gt;、GitHub Blog&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Improvement</category><category domain="changelog-label">application security</category><category domain="changelog-label">enterprise management tools</category><post-id xmlns="com-wordpress:feed-additions:1">100543</post-id></item><item><title>ステージング済みパッケージのnpmバッチ承認リリース</title><link>https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages</link><dc:creator>Allison</dc:creator><pubDate>Mon, 30 Nov 2026 17:36:51 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages</guid><description>&lt;p&gt;npm&amp;#8217;s Staged Publishing Plans let package maintainers bundle multiple staged versions&amp;#8212;up to one version per package&amp;#8212;into a single grouped batch and release them together under one two-factor authentication (2FA) approval.&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages&quot;&gt;npm batch approval releases for staged packages&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt; npmのステージング公開プランを使用すると、パッケージメンテナーは複数のステージング済みバージョン（パッケージごとに最大1バージョン）を1つのグループ化されたバッチにまとめ、1つの2要素認証（2FA）承認の下でまとめてリリースできます。各バージョンを個別に承認する代わりに、複数のパッケージを含むモノレポのリリースには、承認時に表示されたパッケージとバージョンの正確なセットに関連付けられた1つの承認のみが必要になります。&lt;/p&gt;
-&lt;p&gt;従来、段階的な公開ではリリースごとに2要素認証（2FA）が必要だったため、多数のパッケージを一度にリリースする場合、パッケージとバージョンごとに1つの認証が必要でした。また、一部のパッケージが公開されている間に、それに依存する他のパッケージが公開されていないという状況が発生し、リリース途中でインストールが失敗する可能性がありました。公開プランを使用すると、複数のパッケージをまとめて単一のリリースとして管理できます。&lt;/p&gt;
-&lt;p&gt;この機能は、バイパス2FAで付与されたアクセストークンを使用するモノレポパブリッシャーにとって、段階的公開を有効な必須の代替手段として実現するための一歩でもあります。&lt;/p&gt;
-&lt;p&gt;詳細については、npm ドキュメントの&lt;a href=&quot;https://docs.npmjs.com/staged-publishing&quot;&gt;「npm パッケージの段階的公開」&lt;/a&gt;を参照してください。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.com/orgs/community/discussions/categories/npm&quot;&gt;GitHubコミュニティ&lt;/a&gt;内で議論に参加しましょう。 &lt;/p&gt;
-&lt;p&gt;&lt;img decoding=&quot;async&quot; src=&quot;https://github.com/user-attachments/assets/0fe55e20-0445-45a3-b4a0-dd4d3f864696&quot; alt=&quot;社交&quot;&gt;&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages&quot;&gt;ステージングされたパッケージの npm バッチ承認リリースに関する&lt;/a&gt;記事は&lt;a href=&quot;https://github.blog&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Release</category><category domain="changelog-label">supply chain security</category><post-id xmlns="com-wordpress:feed-additions:1">100536</post-id></item><item><title>Copilotコードレビューの請求はデフォルトで組織に請求されます</title><link>https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization</link><dc:creator>Allison</dc:creator><pubDate>Wed, 25 Nov 2026 22:18:03 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization</guid><description>&lt;p&gt;If you haven&amp;#8217;t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization&quot;&gt;Copilot code review billing will default to the organization&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt; Copilotライセンスをお持ちのメンバーに対するCopilotコードレビューの請求方法をまだ選択していない場合、2026年12月30日から組織に請求されます。請求方法を変更するには、それまでに&lt;strong&gt;「メンバー」&lt;/strong&gt;を選択してください。この変更は、Copilot BusinessまたはCopilot Enterpriseをご利用の組織および企業に適用されます。&lt;/p&gt;
-&lt;h2 id=&quot;whats-changing&quot; id=&quot;whats-changing&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#whats-changing&quot;&gt;何が変わるのか&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;現在、請求方法の設定が保存されていない場合、有料のCopilotライセンスを持つメンバーによるレビューは、そのメンバーのCopilot利用権に基づいて行われます。2026年12月30日以降は、これらのレビューはリポジトリを所有する組織に請求されるようになります。AIクレジットの有料利用が有効になっていないアカウント、請求ロックがかかっているアカウント、または請求対象となる顧客がいないアカウントは、代わりに&lt;strong&gt;「メンバー」&lt;/strong&gt;に設定されます。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;既に&lt;strong&gt;「会員」&lt;/strong&gt;または&lt;strong&gt;「組織」&lt;/strong&gt;を選択されている場合は、その選択がそのまま有効となります。&lt;/li&gt;
-&lt;li&gt;副操縦士免許を持たないメンバー向けの個別の設定は変更されません。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;keep-member-billing&quot; id=&quot;keep-member-billing&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#keep-member-billing&quot;&gt;会員への請求を継続する&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;それまでは、未設定の設定には&lt;strong&gt;「デフォルト（メンバー）」&lt;/strong&gt;と表示され、変更に関する通知が表示されます。メンバーのCopilot権限を引き続き使用するには、企業または組織のCopilotポリシー設定で&lt;strong&gt;「メンバー」&lt;/strong&gt;を選択してください。この選択は、デフォルト設定の変更後も有効です。&lt;/p&gt;
-&lt;p&gt;貴社がこの設定を管理している場合、企業オーナーがこの選択を行います。&lt;/p&gt;
-&lt;p&gt;組織課金にはAIクレジットの有料利用が必要となり、組織の支出が増加する可能性があります。&lt;/p&gt;
-&lt;p&gt;詳細については、 &lt;a href=&quot;https://docs.github.com/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review&quot;&gt;「GitHub Copilot によるコードレビューの設定」を&lt;/a&gt;参照してください。&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization&quot;&gt;Copilotのコードレビューの課金はデフォルトで組織に適用されるようになります&lt;/a&gt;。この記事は&lt;a href=&quot;https://github.blog&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Improvement</category><category domain="changelog-label">copilot</category><post-id xmlns="com-wordpress:feed-additions:1">100524</post-id></item><item><title>GitHub.comでの通知をより予測可能に</title><link>https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com</link><dc:creator>Allison</dc:creator><pubDate>Tue, 24 Nov 2026 16:40:59 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com</guid><description>&lt;p&gt;Starting December 1, 2026, we&amp;#8217;re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of activity.&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com&quot;&gt;More predictable notifications on GitHub.com&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt; 2026年12月1日より、GitHub.comの通知機能を1週間かけて移行します。これは、サブスクリプションの予測可能性を高め、予期せぬ動作を修正し、拡大するアクティビティ規模に対応するためです。&lt;/p&gt;
-&lt;p&gt;展開期間中は、ユーザーによって通知の動作が異なる場合があります。特に操作は必要ありませんが、以下の変更により、通知の管理やフィルタリング方法に影響が出る可能性があります。この変更はGitHub Enterprise Serverには適用されません。&lt;/p&gt;
-&lt;h2 id=&quot;what-is-changing&quot; id=&quot;what-is-changing&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#what-is-changing&quot;&gt;何が変わるのか&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;ルーチン的な操作では再登録されません：&lt;/strong&gt;以前は、手動で登録を解除した後、コメント、プルリクエストのレビュー送信、スレッドの状態変更、マージキューの操作などの通知操作を行うと、再登録されていました。現在は、これらの操作を行っても登録解除された状態が維持されます。ただし、メンション、担当者への割り当て、プルリクエストのレビュー依頼の受信は、ユーザーの注意を必要とするため、引き続き再登録されます。
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;チームメンション通知は、現在のチームメンバーシップとメンションを反映するようになります。&lt;/strong&gt;以前は、チームメンションを削除したり、チームを脱退したりした後も通知を受け取り続けることができました。メンション後にチームに参加した場合、今後のアクティビティに関する通知は受け取れませんでした。現在は、メンションを削除したりチームを脱退したりすると、そのチームメンションに基づく今後の通知が停止されるため、通知の数が減る可能性があります。チームに参加すると、既にメンションされているスレッドでの今後のアクティビティに関する通知が有効になります。コメントなどの他の理由でも、通知が届く場合があります。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;メンションを削除しても、他の理由で受信する通知は停止しません。&lt;/strong&gt;以前は、メンションを削除すると、他の方法で参加していた場合でも通知が停止することがありました。しかし、現在は、誰かがメンションを削除しても、コメントやタスク割り当てなど、他の理由で参加している限り、購読は継続されます。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;購読ページには、手動で追加した購読のみが表示されます&lt;/strong&gt;。&lt;a href=&quot;https://github.com/notifications/subscriptions&quot;&gt;購読ページに&lt;/a&gt;は、明示的に購読したスレッドのみが表示され、作成、コメント、割り当て、メンション、またはレビュー依頼などの理由で通知を受け取るスレッドは表示されません。これらの通知を管理したり、一括で購読を解除したりするには、&lt;a href=&quot;https://github.com/notifications&quot;&gt;通知受信トレイ&lt;/a&gt;を使用してください。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;通知理由には一貫した優先順位が適用されます。&lt;/strong&gt;受信トレイとメールのフッターに表示される理由は、最新のアクティビティではなく、優先順位に基づいて表示されます。表示順序は、メンション、チームメンション、割り当て、レビュー依頼、コメント、手動、作成者、状態変更、購読済みです。課題の場合、割り当てが最も優先順位が高くなります。通知理由に基づいてフィルタリングや自動化を行っている場合は、表示される理由が変わる可能性があるため、これらのルールを確認してください。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;メールヘッダーにはすべての通知理由が含まれます：&lt;/strong&gt;通知メールのヘッダーには、「メンション」や「購読済み」など、該当するすべての通知理由が含まれるようになり、通知をより適切にフィルタリングできるようになります。これらの通知理由に基づいてフィルタや自動化を使用している場合は、すべての通知理由が含まれるようになるため、内容を確認してください。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;セキュリティ勧告のコメントでチームが言及された場合、「チーム言及」という理由が表示されます。&lt;/strong&gt;リポジトリのセキュリティ勧告のコメントであなたのチームが@メンションされた場合、通知には「コメントされました」ではなく「チーム言及」と表示されます。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;通知設定、監視対象リポジトリ、カスタムスレッド購読、以前に配信された通知など、その他の通知動作は変更されません。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.com/orgs/community/discussions/213452&quot;&gt;GitHubコミュニティ&lt;/a&gt;で議論に参加しましょう。&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com&quot;&gt;GitHub.com の通知をより予測可能にする&lt;/a&gt;記事が&lt;a href=&quot;https://github.blog&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Improvement</category><category domain="changelog-label">community engagement</category><post-id xmlns="com-wordpress:feed-additions:1">100466</post-id></item><item><title>課題ステータスとリポジトリボードはパブリックプレビュー版です</title><link>https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview</link><dc:creator>Allison</dc:creator><pubDate>Mon, 23 Nov 2026 20:37:11 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview</guid><description>&lt;p&gt;Open or closed doesn&amp;#8217;t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what&amp;#8217;s in flight&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview&quot;&gt;Issue statuses and repository boards are in public preview&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt;オープンかクローズかだけでは、問題の現状を正確に把握することはできません。より具体的なステータスを使用することで、チームやエージェントに進行中の作業や次に取り組むべき作業に関する共通認識を提供し、リポジトリボードで進捗状況を視覚化できるようになりました。&lt;/p&gt;
-&lt;h2 id=&quot;issue-statuses&quot; id=&quot;issue-statuses&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#issue-statuses&quot;&gt;問題ステータス&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;課題の進捗状況を直接追跡できます。&lt;/strong&gt;課題作成時にステータスを選択するか、課題ヘッダーから変更できます。選択したステータスは、リポジトリの課題ページ、&lt;a href=&quot;https://github.com/issues&quot;&gt;課題ダッシュボード&lt;/a&gt;、リポジトリボード上の課題アイコンに反映されます。リポジトリボードでは、 &lt;code&gt;status:&lt;/code&gt;フィルターを使用して、探している課題を見つけることができます。&lt;/p&gt;
-&lt;p&gt;利用可能なステータスは以下のとおりです。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;やり残し&lt;/li&gt;
-&lt;li&gt;やること&lt;/li&gt;
-&lt;li&gt;進行中&lt;/li&gt;
-&lt;li&gt;レビュー中&lt;/li&gt;
-&lt;li&gt;終わり&lt;/li&gt;
-&lt;li&gt;予定外&lt;/li&gt;
-&lt;li&gt;重複&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;ステータスの自動更新。&lt;/strong&gt;ステータスを正確に保つため、以下の自動化処理が課題に適用されます。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;下書きのプルリクエストを課題にリンクすると、課題は&lt;strong&gt;「進行中」&lt;/strong&gt;に移動します。&lt;/li&gt;
-&lt;li&gt;ドラフトのプルリクエストを&lt;strong&gt;「レビュー準備完了」&lt;/strong&gt;としてマークすると、課題は&lt;strong&gt;「レビュー中」&lt;/strong&gt;に移動します。&lt;/li&gt;
-&lt;li&gt;オープンなプルリクエストを課題にリンクすると、課題は&lt;strong&gt;「レビュー中」&lt;/strong&gt;に移動します。&lt;/li&gt;
-&lt;li&gt;課題にユーザーを割り当てると、その課題は&lt;strong&gt;Todo&lt;/strong&gt;に移動します。&lt;/li&gt;
-&lt;li&gt;問題にエージェントを割り当てると、その問題は&lt;strong&gt;「進行中」&lt;/strong&gt;に移動します。&lt;/li&gt;
-&lt;li&gt; GitHubプロジェクトのステータス値が課題のステータスと一致する場合、どちらかのステータスを変更すると、もう一方のステータスも更新されます。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;strong&gt;GraphQL、REST API、およびMCPサーバーをサポートしています。&lt;/strong&gt;自動化ツールとエージェントは、課題のステータスを読み取り、ステータスを設定し、課題作成時に初期ステータスを選択できます。ステータスの変更は、Copilot自動化ツールのトリガーとしても利用可能です。&lt;/p&gt;
-&lt;h2 id=&quot;repository-boards&quot; id=&quot;repository-boards&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#repository-boards&quot;&gt;リポジトリボード&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;リポジトリの保存済みビューがボードレイアウトに対応し、リポジトリから離れることなく作業の進捗状況を確認したり、課題を更新したりすることが簡単にできるようになりました。ワークフローのより高度な計画機能が必要な場合は、 &lt;a href=&quot;https://docs.github.com/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects&quot;&gt;GitHubプロジェクトを&lt;/a&gt;使用できます。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;新しいビューを作成するか、既存のビューを開いて、[表示オプション]メニュー⚙️を使用してボードレイアウトに切り替えます。&lt;/li&gt;
-&lt;li&gt;ステータスごとにグループ化すると、問題が整理されて表示されます。また、問題を別の列にドラッグすると、ステータスを更新できます。&lt;/li&gt;
-&lt;li&gt;列、スイムレーン、表示フィールド、並べ替えなどを設定して、ボードをカスタマイズします。 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;video loop controls autoplay muted width=&quot;100%&quot; src=&quot;https://github.com/user-attachments/assets/f48b1ccf-68ee-4d29-9868-8e8e9b5d7830&quot;&gt;
-
-&lt;/video&gt;&lt;/p&gt;
-&lt;h2 id=&quot;issue-fields-are-now-independent-of-issue-types&quot; id=&quot;issue-fields-are-now-independent-of-issue-types&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#issue-fields-are-now-independent-of-issue-types&quot;&gt;課題フィールドは課題タイプとは独立しました&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;以前は、&lt;strong&gt;優先度&lt;/strong&gt;以外の課題フィールドを課題に表示するには、課題タイプにマッピングする必要がありました。今回の変更により、課題サイドバーのフィールドセクションにある歯車アイコン⚙️メニューから、課題タイプに関係なく、任意の課題フィールドを課題に追加できるようになりました。フィールドは、タイプに固定されている場合のみ、デフォルトで表示されます。課題フィールドの詳細については、 &lt;a href=&quot;https://docs.github.com/issues/tracking-your-work-with-issues/using-issues/managing-issue-fields&quot;&gt;ドキュメント&lt;/a&gt;をご覧ください。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/orgs/community/discussions/212171&quot;&gt;コミュニティの議論&lt;/a&gt;に参加しましょう。&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog&quot;&gt;GitHub Blog&lt;/a&gt;に最初に投稿された記事「 &lt;a href=&quot;https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview&quot;&gt;課題ステータスとリポジトリボードがパブリックプレビューになりました」&lt;/a&gt; 。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Release</category><category domain="changelog-label">projects &amp;amp; issues</category><post-id xmlns="com-wordpress:feed-additions:1">100460</post-id></item><item><title>シークレットスキャンにより、Slackの誤検知が減少</title><link>https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack</link><dc:creator>Allison</dc:creator><pubDate>Mon, 23 Nov 2026 18:32:59 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack</guid><description>&lt;p&gt;Secret scanning now reduces false-positive detections for Slack secrets. False positives reduced The following detector improvements reduce false-positive matches for supported secrets. Provider Secret type Improvement Slack slack_incoming_webhook_url Exclude URLs&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack&quot;&gt;Secret scanning reduces false positives for Slack&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt;シークレットスキャン機能により、Slackのシークレットに関する誤検出が削減されました。&lt;/p&gt;
-&lt;h2 id=&quot;false-positives-reduced&quot; id=&quot;false-positives-reduced&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#false-positives-reduced&quot;&gt;偽陽性が減少しました&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;以下の検出器の改善により、サポートされている秘密情報に対する誤検出が低減されます。 &lt;/p&gt;
-&lt;div data-target=&quot;content-table-wrap.container&quot; class=&quot;content-table-wrap&quot;&gt;&lt;content-table-wrap&gt;&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;プロバイダー&lt;/th&gt;
-&lt;th&gt;秘密のタイプ&lt;/th&gt;
-&lt;th&gt;改善&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;スラック&lt;/td&gt;
-&lt;td&gt;&lt;code&gt;slack_incoming_webhook_url&lt;/code&gt;&lt;/td&gt;
-&lt;td&gt; Slackの受信Webhook URL形式を使用していないURLを除外します。 &lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;&lt;/content-table-wrap&gt;&lt;/div&gt;
-&lt;h2 id=&quot;learn-more&quot; id=&quot;learn-more&quot; &gt;&lt;a class=&quot;heading-link&quot; href=&quot;#learn-more&quot;&gt;もっと詳しく知る&lt;span class=&quot;heading-hash pl-2 text-italic text-bold&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt; &lt;a href=&quot;https://docs.github.com/code-security/secret-scanning/introduction/about-secret-scanning&quot;&gt;シークレットスキャン&lt;/a&gt;に関する詳細情報や、 &lt;a href=&quot;https://docs.github.com/code-security/secret-scanning/introduction/supported-secret-scanning-patterns&quot;&gt;サポートされているシークレットの全リスト&lt;/a&gt;については、ドキュメントをご覧ください。ご意見・ご感想は、&lt;a href=&quot;https://gh.io/community-secret-scanning&quot;&gt;コミュニティディスカッション&lt;/a&gt;でお聞かせください。&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt;この記事&lt;a href=&quot;https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack&quot;&gt;「シークレットスキャンによりSlackの誤検知が減少」は、&lt;/a&gt; &lt;a href=&quot;https://github.blog&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Improvement</category><category domain="changelog-label">application security</category><post-id xmlns="com-wordpress:feed-additions:1">100457</post-id></item><item><title>コードカバレッジのアップロードで、無効なレポート形式が警告されるようになりました。</title><link>https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats</link><dc:creator>Allison</dc:creator><pubDate>Mon, 23 Nov 2026 15:28:36 +0000</pubDate><guid isPermaLink="false">https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats</guid><description>&lt;p&gt;The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn&amp;#8217;t in a supported format, the upload step fails and the&amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats&quot;&gt;Code coverage uploads now flag invalid report formats&lt;/a&gt; appeared first on &lt;a href=&quot;https://github.blog&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;
-</description><content:encoded>&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot; &quot;http://www.w3.org/TR/REC-html40/loose.dtd&quot;&gt;
-&lt;html&gt;&lt;body&gt;&lt;p&gt; GitHub Code Qualityの&lt;code&gt;upload-code-coverage&lt;/code&gt;アクションは、カバレッジレポートがCobertura XML形式であることを確認するようになりました。サポートされている形式でない場合、アップロード手順は失敗し、アクションログに次のエラーが表示されます。&lt;/p&gt;
-&lt;blockquote&gt;&lt;p&gt;
-このファイルはCobertura XMLレポートではありません。Cobertura XMLレポートをアップロードしてください。
-&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;以前は、これらのアップロードは成功したように見えましたが、プルリクエストに反映されませんでした。今後は、ワークフローの実行時に問題が明らかになり、明確な次のステップが示されます。&lt;/p&gt;
-&lt;p&gt;ワークフローがこのエラーで失敗するようになった場合は、テストフレームワークをCobertura XMLを出力するように構成するか、アップロード手順の前にレポートをCobertura XMLに変換してください。&lt;/p&gt;
-&lt;p&gt;また、有効なCoberturaレポートの処理をより柔軟にしました。軽微な構造上の問題でレポートを拒否することはなくなり、使用可能な行番号やヒット数がない行については、レポート全体を破棄するのではなく、個々の行をスキップするようになりました。&lt;/p&gt;
-&lt;p&gt;コードカバレッジを使用するには、リポジトリでGitHub Code Qualityを有効にする必要があります。この変更は、GitHub Enterprise CloudおよびGitHub Team（データレジデンシー付きのGitHub Enterprise Cloudを含む）で現在利用可能です。GitHub Enterprise Serverでは利用できません。GitHub &lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/code-security/how-tos/maintain-quality-code/set-up-code-coverage&quot;&gt;Enterprise Cloudでリポジトリのコードカバレッジを設定する&lt;/a&gt;方法については、こちらをご覧ください。&lt;/p&gt;
-&lt;/body&gt;&lt;/html&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats&quot;&gt;コードカバレッジのアップロードで無効なレポート形式が警告&lt;/a&gt;されるようになりました。この記事は&lt;a href=&quot;https://github.blog&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;
-</content:encoded><category domain="changelog-type">Improvement</category><category domain="changelog-label">application security</category><post-id xmlns="com-wordpress:feed-additions:1">100434</post-id></item></channel></rss>
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/&quot;&gt;JetBrains向けGitHub Copilotにおける自動化などに関する&lt;/a&gt;記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item></channel></rss>
