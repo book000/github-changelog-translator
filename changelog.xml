@@ -1,4 +1,170 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"><channel><title>GitHub Changelog</title><atom:link href="https://book000.github.io/github-changelog-translator/changelog.xml" rel="self" type="application/rss+xml"></atom:link><link>https://blog.github.com/changelog/</link><description>Updates, ideas, and inspiration from GitHub to help developers build and design software.</description><lastBuildDate>Tue, 15 Dec 2026 15:42:40 +0000</lastBuildDate><language>ja</language><sy:updatePeriod>hourly</sy:updatePeriod><sy:updateFrequency>1</sy:updateFrequency><item><title>GitHub Copilotがクラウドセッションでのコンピュータ利用をサポートするようになりました</title><link>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/</link><pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</guid><description>&lt;p&gt;You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"><channel><title>GitHub Changelog</title><atom:link href="https://book000.github.io/github-changelog-translator/changelog.xml" rel="self" type="application/rss+xml"></atom:link><link>https://blog.github.com/changelog/</link><description>Updates, ideas, and inspiration from GitHub to help developers build and design software.</description><lastBuildDate>Wed, 16 Dec 2026 02:20:04 +0000</lastBuildDate><language>ja</language><sy:updatePeriod>hourly</sy:updatePeriod><sy:updateFrequency>1</sy:updateFrequency><item><title>シークレットスキャン機能にDatadogとSiemensの検出器を追加</title><link>https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/</link><pubDate>Wed, 16 Dec 2026 02:20:04 +0000</pubDate><category domain="changelog-type">Improvement</category><category domain="changelog-label">Application Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</guid><description>&lt;p&gt;Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/&quot;&gt;Secret scanning adds detectors for Datadog and Siemens&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;シークレットスキャン機能が、リポジトリ内でDatadog v2アプリケーションキーまたはシーメンスコードトークンを検出した場合に警告を発するようになりました。&lt;/p&gt;
+&lt;h2 id=&quot;detectors-added&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-detectors-added&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/#detectors-added&quot;&gt;検出器が追加されました&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;div class=&quot;table-scroll&quot; data-scroll-labelledby=&quot;detectors-added&quot;&gt;&lt;table aria-labelledby=&quot;detectors-added&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;プロバイダー&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;秘密のタイプ&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;データドッグ&lt;/td&gt;&lt;td&gt;&lt;code&gt;datadog_app_key&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;シーメンス&lt;/td&gt;&lt;td&gt;&lt;code&gt;siemens_code_token&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt; &lt;code&gt;Partner&lt;/code&gt;アラートは&lt;a href=&quot;https://docs.github.com/code-security/secret-scanning/secret-scanning-partnership-program/secret-scanning-partner-program&quot;&gt;、シークレットスキャンパートナーシッププログラム&lt;/a&gt;を通じて公開リポジトリでシークレットが発見された場合に、シークレットの発行者に通知します。 &lt;code&gt;User&lt;/code&gt;アラートは、あなたのリポジトリでシークレットが発見された場合に、あなたに通知します。&lt;/p&gt;
+&lt;p&gt;これらのアップデートは、パブリックリポジトリでは無料で利用でき、GitHub Secret Protectionが有効になっている組織所有のプライベートリポジトリおよび内部リポジトリでも利用可能です。&lt;/p&gt;
+&lt;h2 id=&quot;learn-more&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-learn-more&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/#learn-more&quot;&gt;もっと詳しく知る&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt; &lt;a href=&quot;https://docs.github.com/code-security/secret-scanning/introduction/about-secret-scanning&quot;&gt;シークレットスキャン&lt;/a&gt;について詳しく知りたい場合、または&lt;a href=&quot;https://docs.github.com/code-security/secret-scanning/introduction/supported-secret-scanning-patterns&quot;&gt;サポートされているシークレットの全リスト&lt;/a&gt;を確認するには、こちらをご覧ください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/&quot;&gt;秘密スキャン機能にDatadogとSiemensの検出器が追加されました。&lt;/a&gt;この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>オンデマンドのシークレットスキャン機能がVS Code Chatにも拡張</title><link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/</link><pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Copilot</category><category domain="changelog-label">Application Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</guid><description>&lt;p&gt;On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/&quot;&gt;On-demand secret scanning expands to VS Code Chat&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;オンデマンドのシークレットスキャン機能が、VS Code ChatのCopilotハーネスセッションにも拡張されました。これは、既存のCopilot CLI、Copilotアプリ、およびサポートされているCopilot SDK統合機能に加えて提供されるものです。この機能は2027年1月29日までオプトイン方式で有効になりますが、それ以降はこれらのプラットフォーム全体でオンデマンドのセキュリティレビュー時にデフォルトで実行されるようになります。 &lt;/p&gt;
+&lt;h3 id=&quot;secret-scanning-in-vs-code-chat&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-secret-scanning-in-vs-code-chat&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/#secret-scanning-in-vs-code-chat&quot;&gt;VS Code Chat でのシークレットスキャン&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&quot;https://code.visualstudio.com/updates/v1_149#_detect-secrets-with-security-review-preview&quot;&gt;VS Code 1.149 のパブリックプレビュー&lt;/a&gt;では、 &lt;code&gt;/security-review&lt;/code&gt; GitHub が独自に構築した秘密情報検出モデルを使用して、パスワードなどの認識可能な形式を持たない認証情報を検出できます。&lt;/p&gt;
+&lt;p&gt;試すには、VS Code の設定で&lt;code&gt;chat.copilot.securityReview.secretDetection.enabled&lt;/code&gt;を有効にしてから、Copilot ハーネス セッションで&lt;code&gt;/security-review&lt;/code&gt;を実行してください。この設定は、新規セッションと再開されたセッションの両方に適用されます。組織でプレビュー機能が許可されている必要があります。 &lt;/p&gt;
+&lt;h3 id=&quot;secret-scanning-by-default-in-copilot&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-secret-scanning-by-default-in-copilot&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/#secret-scanning-by-default-in-copilot&quot;&gt;Copilotのデフォルトのシークレットスキャン&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;2027年1月29日&lt;/strong&gt;より、 &lt;code&gt;security-review&lt;/code&gt;におけるシークレットスキャンが一般提供開始となり、Copilot CLI、Copilotアプリ、VS Code ChatのCopilotハーネスセッション、およびGitHubで認証されたサポート対象のCopilot SDK統合において&lt;code&gt;security-review&lt;/code&gt;を要求すると、デフォルトで実行されるようになります。&lt;/p&gt;
+&lt;p&gt; SDK統合は&lt;a href=&quot;https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/#enable-secret-scanning&quot;&gt;、オンデマンドシークレットスキャンに関するお知らせ&lt;/a&gt;に記載されている認証要件を満たす必要があります。シークレットスキャンは、リポジトリの履歴ではなく、レビュー対象の変更をスキャンし、無関係なチャットリクエストでは実行されません。最新の設定手順については、オンデマンドシークレットスキャンに関するお知らせを参照してください。 &lt;/p&gt;
+&lt;h3 id=&quot;estimated-secret-detection-consumption&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-estimated-secret-detection-consumption&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/#estimated-secret-detection-consumption&quot;&gt;秘密検出時の推定消費量&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;秘密スキャンには、 &lt;a href=&quot;https://docs.github.com/billing/concepts/product-billing/github-advanced-security#secret-protection-ai-credits&quot;&gt;秘密保護AIクレジット&lt;/a&gt;が使用されます。以下の表は、レビューにおける秘密検出コンポーネントのAIクレジット消費量の推定値を示しています。 &lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;div class=&quot;table-scroll&quot; data-scroll-labelledby=&quot;estimated-secret-detection-consumption&quot;&gt;&lt;table aria-labelledby=&quot;estimated-secret-detection-consumption&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;秘密スキャンが実行される場所&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;スキャンごとの標準的な範囲&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;VS Code Chat、Copilot CLI、Copilotアプリ、およびCopilot SDK向けのオンデマンド&lt;code&gt;security-review&lt;/code&gt;エージェント&lt;/td&gt;&lt;td&gt;2～10 AIクレジット（0.02米ドル～0.10米ドル）&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;副操縦士コードレビュー（バランスレベルまたは最大レビュー努力レベル）&lt;/td&gt;&lt;td&gt; 2～10 AIクレジット（0.02米ドル～0.10米ドル）&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;副操縦士コードレビュー（簡易レビューレベル）&lt;/td&gt;&lt;td&gt;なし。秘密スキャンは実行されません。&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;これらの数値はあくまで概算であり、レビューにおけるシークレットスキャン部分のみを対象としています。レビュー全体の消費量を示すものではありません。これらの概算は、1～5個の異なるファイルを1回スキャンし、各ファイルを最大1MiBのスキャンコンテンツとともに1回送信することを想定しています。&lt;/p&gt;
+&lt;p&gt;消費量は、発見された秘密の数ではなく、コンテンツの量とスキャンされたファイルの数によって決まります。実際の消費量はこれらの範囲から外れる場合があり、変動する可能性があります。&lt;/p&gt;
+&lt;p&gt;ライトレビューでは秘密スキャンは実行されないため、秘密保護AIクレジットは消費されません。ただし、コパイロットコードレビューに関するその他の料金は引き続き適用されます。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/&quot;&gt;オンデマンドのシークレットスキャン機能がVS Code Chatに拡張されました&lt;/a&gt;。この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>GitHub Copilotモデルは2026年12月14日に非推奨となりました。</title><link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/</link><pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate><category domain="changelog-type">Retired</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</guid><description>&lt;p&gt;As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/&quot;&gt;GitHub Copilot models deprecated on December 14, 2026&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;2026年12月14日をもって、Copilot Chat、インライン編集、質問モード、エージェントモード、コード補完など、ほとんどのGitHub Copilotエクスペリエンスにおいて、以下のモデルは非推奨となりました。Claude Haiku 4.5は、年間プランをご利用のGitHub Copilot個人ユーザー向けに引き続き提供されます。&lt;/p&gt;
+&lt;p&gt;これらの廃止は&lt;a href=&quot;https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/&quot;&gt;2026年11月13日に発表され&lt;/a&gt;ました。&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;div class=&quot;table-scroll&quot; data-scroll-label=&quot;Table&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;モデル&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;廃止日&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;代替案の提案&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;クロード・フェイブル5&lt;/td&gt;&lt;td&gt; 2026年12月14日&lt;/td&gt;&lt;td&gt;クロード・ファブル 5.2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;クロード・ハイク 4.5&lt;/td&gt;&lt;td&gt; 2026年12月14日&lt;/td&gt;&lt;td&gt;クロード・ハイク 5.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ジェミニ3.8フラッシュ&lt;/td&gt;&lt;td&gt;2026年12月14日&lt;/td&gt;&lt;td&gt;ジェミニ4号水素&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;ジェミニ4号アルゴン&lt;/td&gt;&lt;td&gt;2026年12月14日&lt;/td&gt;&lt;td&gt;ジェミニ4カーボン&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Grok 4.6&lt;/td&gt;&lt;td&gt; 2026年12月14日&lt;/td&gt;&lt;td&gt;Grok 4.7&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;事前通知にも記載されていたキミK3は、2026年12月18日に廃止される予定です。&lt;/p&gt;
+&lt;p&gt;これらのモデルを使用しているワークフローや統合を、サポートされている代替モデルに更新してください。推奨される代替モデルは、管理者がデフォルトのモデルアクセスを無効にしたり、特定のモデルを無効にしたりしていない限り、Copilot Business および Copilot Enterprise でデフォルトで有効になっています。必要に応じて、管理者は Copilot 設定のモデルポリシーを通じて代替モデルを有効にできます。&lt;/p&gt;
+&lt;p&gt;有効化すると、代替モデルはサポートされているCopilotエクスペリエンスのモデルセレクターに表示されます。非推奨モデルを削除するために特別な操作は必要ありません。GitHub Enterpriseのお客様でご質問がある場合は、アカウントチームにお問い合わせください。&lt;/p&gt;
+&lt;h3 id=&quot;share-your-feedback&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-share-your-feedback&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/#share-your-feedback&quot;&gt;ご意見をお聞かせください&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;利用可能なモデルを比較するには、 &lt;a href=&quot;https://docs.github.com/copilot/reference/ai-models/supported-models?utm_source=model-release-announcement&amp;#x26;utm_medium=changelog&amp;#x26;utm_campaign=newmodels&quot;&gt;サポートされているモデルのリファレンスを&lt;/a&gt;参照するか、 &lt;a href=&quot;https://github.com/orgs/community/discussions/categories/copilot-conversations?utm_source=model-release-announcement&amp;#x26;utm_medium=changelog&amp;#x26;utm_campaign=newmodels&quot;&gt;GitHub コミュニティ&lt;/a&gt;でフィードバックを共有してください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/&quot;&gt;GitHub Copilot モデルは 2026 年 12 月 14 日に非推奨になりました&lt;/a&gt;。この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>Kimi K3.1 ProがGitHub Copilotで利用可能になりました。</title><link>https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/</link><pubDate>Tue, 15 Dec 2026 21:31:11 +0000</pubDate><category domain="changelog-type">Improvement</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</guid><description>&lt;p&gt;Kimi K3.1 Pro, Moonshot AI&apos;s open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/&quot;&gt;Kimi K3.1 Pro is now available in GitHub Copilot&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;Moonshot AIが開発した、複数ステップのコーディングタスク向けオープンウェイトモデル&lt;a href=&quot;https://huggingface.co/moonshotai/Kimi-K3.1-Pro&quot;&gt;「Kimi K3.1 Pro」&lt;/a&gt;が、GitHub Copilotで一般提供開始されました。&lt;/p&gt;
+&lt;p&gt; GitHubはFireworks AI上でKimi K3.1 Proをホストしています。&lt;/p&gt;
+&lt;p&gt; Copilotは、Moonshot AIのトークンごとのレートに基づき、GitHub AI Creditsで使用量を計測します。詳細は、 &lt;a href=&quot;https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing&quot;&gt;GitHub Copilotモデルの価格設定を&lt;/a&gt;ご覧ください。 &lt;/p&gt;
+&lt;h2 id=&quot;availability-in-github-copilot&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-availability-in-github-copilot&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/#availability-in-github-copilot&quot;&gt;GitHub Copilotで利用可能&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Kimi K3.1 Proは、使用量ベースの課金方式を採用しているCopilot Pro、Copilot Pro+、Copilot Max、Copilot Business、およびCopilot Enterpriseプランのお客様向けに順次展開されます。プレミアムリクエストを使用する年間契約プランには、このモデルは含まれません。&lt;/p&gt;
+&lt;p&gt; &lt;strong&gt;Kimi K3.1 Proは&lt;/strong&gt;以下の地域で選択できます：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt; Visual Studio Code&lt;/li&gt;
+&lt;li&gt; Visual Studio&lt;/li&gt;
+&lt;li&gt;コパイロットCLI&lt;/li&gt;
+&lt;li&gt; GitHub Copilotクラウドエージェント&lt;/li&gt;
+&lt;li&gt;GitHub Copilotアプリ&lt;/li&gt;
+&lt;li&gt;github.com&lt;/li&gt;
+&lt;li&gt; GitHubモバイル（iOSおよびAndroid）&lt;/li&gt;
+&lt;li&gt; JetBrains IDE&lt;/li&gt;
+&lt;li&gt; Xcode&lt;/li&gt;
+&lt;li&gt;日食&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;まだモデルが表示されていない場合は、順次展開が進むので、後日ご確認ください。 &lt;/p&gt;
+&lt;h2 id=&quot;enabling-access-for-copilot-business-and-copilot-enterprise&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-enabling-access-for-copilot-business-and-copilot-enterprise&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/#enabling-access-for-copilot-business-and-copilot-enterprise&quot;&gt;Copilot BusinessおよびCopilot Enterpriseへのアクセスを有効にする&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Kimi K3.1 Proは、Copilot BusinessおよびCopilot Enterpriseではデフォルトで無効になっています。チームで利用できるようにするには、 &lt;a href=&quot;https://docs.github.com/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies&quot;&gt;Copilotポリシー設定&lt;/a&gt;でこのモデルを有効にしてください。&lt;/p&gt;
+&lt;p&gt;オープンウェイトモデルを導入する前に、組織のセキュリティ、コンプライアンス、およびデータガバナンスの要件に照らし合わせて検討してください。&lt;/p&gt;
+&lt;p&gt; Kimi K3.1 Pro の使い心地について&lt;a href=&quot;https://github.com/orgs/community/discussions/categories/copilot-conversations&quot;&gt;、GitHub Community の Copilot ディスカッション&lt;/a&gt;でぜひご意見をお聞かせください。対応モデルの全リストについては、 &lt;a href=&quot;https://docs.github.com/copilot/reference/ai-models/supported-models&quot;&gt;GitHub Copilot でサポートされている AI モデルを&lt;/a&gt;ご覧ください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/&quot;&gt;Kimi K3.1 ProがGitHub Copilotで利用可能になりました。&lt;/a&gt;この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>インドとブラジルにデータ拠点を置くGitHub Enterprise Cloudが一般提供開始</title><link>https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/</link><pubDate>Tue, 15 Dec 2026 21:10:27 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Enterprise Management Tools</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</guid><description>&lt;p&gt;GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/&quot;&gt;GitHub Enterprise Cloud with data residency in India and Brazil is generally available&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;ブラジルとインドにデータ保存場所を設定したGitHub Enterprise Cloudが一般提供開始となり、GitHub Enterprise Cloudのお客様は、コードとリポジトリデータの保存場所をより柔軟に選択できるようになります。&lt;/p&gt;
+&lt;p&gt; GitHub Enterprise Cloudは、Microsoft Azureを基盤とするGitHub Enterpriseのマルチテナント型エンタープライズSaaSデプロイメントオプションです。高可用性、高セキュリティ、高パフォーマンスを備えた、エンドツーエンドの単一DevOpsプラットフォームを提供します。インドとブラジルが、既存のデータ拠点リージョンである欧州連合、米国、オーストラリア、日本に加わります。&lt;/p&gt;
+&lt;p&gt;一部のデータは、お客様の地域外で処理される場合があります。 &lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/admin/data-residency/about-storage-of-your-data-with-data-residency&quot;&gt;データの所在地に関するデータの保存については、「データの所在地に関するデータ保存について」を&lt;/a&gt;ご覧ください。&lt;/p&gt;
+&lt;p&gt;まだ利用できません&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;GitHub Codespaces（ブラジル）近日公開&lt;/li&gt;
+&lt;li&gt;GitHub Copilot（地域内処理：ブラジルおよびインド） &lt;a href=&quot;https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/github-copilot-with-data-residency&quot;&gt;GitHub Copilot（データレジデンシー対応&lt;/a&gt;） &lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;how-can-you-get-started&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-how-can-you-get-started&quot;&gt;&lt;/span&gt;&lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/#how-can-you-get-started&quot;&gt;どのように始めれば良いですか？&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;まずは&lt;a href=&quot;https://github.com/enterprise/contact?utm_campaign=ghec-data-residency-leads&quot;&gt;弊社の営業チームまでお問い合わせください&lt;/a&gt;。データレジデンシーに関する詳細は、弊社の&lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/admin/data-residency/about-github-enterprise-cloud-with-data-residency&quot;&gt;データレジデンシーに関するドキュメント&lt;/a&gt;および&lt;a href=&quot;https://github.com/enterprise/data-residency&quot;&gt;GitHub Enterprise Cloudのデータレジデンシーに関するページをご覧ください&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/&quot;&gt;インドとブラジルにデータ拠点を置くGitHub Enterprise Cloudが一般提供開始となりました&lt;/a&gt;。この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>GitHub Enterprise Server 3.23が一般提供開始となりました。</title><link>https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/</link><pubDate>Tue, 15 Dec 2026 20:55:08 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Enterprise Management Tools</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga</guid><description>&lt;p&gt;GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/&quot;&gt;GitHub Enterprise Server 3.23 is now generally available&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;GitHub Enterprise Server (GHES) 3.23がリリースされ、プラットフォーム全体に新たな機能が導入されました。3.23リリースの主な変更点は以下のとおりです。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt; GitHub Projects で作業する場合、フィルターを論理&lt;code&gt;OR&lt;/code&gt; 、明示的な&lt;code&gt;AND&lt;/code&gt; 、および括弧によるグループ化と組み合わせることで、より正確なプロジェクト ビューを作成できます。たとえば、 &lt;code&gt;(status:Done OR status:Todo) is:issue&lt;/code&gt;どちらかのステータスを持つ課題を表示します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt; GitHub Secret Protection を使用している企業では、GHES の AI シークレット検出機能を使用することで、エアギャップ環境を含むネットワーク内で非構造化シークレットを完全に検出できます。自己完結型で高度に最適化されたモデルは、GPU、ホスト型 LLM、または外部接続なしでアプライアンスの CPU 上で動作します。この機能はパブリックプレビュー段階であり、変更される可能性があります。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;開発者は、npmに加え、GitHub Advisory Databaseを通じて、PyPI、Maven、RubyGems、NuGet、Go、Rust、Composerにおける既知の悪意のあるパッケージを特定できます。このデータベースは、OpenSSFのmalicious-packagesリポジトリからマルウェアに関するアドバイザリを自動的に取り込み、これらのエコシステム全体にわたるカバレッジを拡大します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;デフォルトでは、Dependabot はパッケージのバージョンがレジストリに登録されてから少なくとも 3 日間経過するまで、バージョン更新のプル リクエストを開始しません。ただし、セキュリティ更新のプル リクエストは即座に開始します。この待機期間により、ユーザーが更新をマージする前に、メンテナーとコミュニティが脆弱性やバグのあるリリースを検出して報告する時間を確保できます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt; GitHub Actions は、リポジトリをキャッシュポイズニングから保護するのに役立ちます。プルリクエストの&lt;code&gt;pull_request_target&lt;/code&gt; 、 &lt;code&gt;issue_comment&lt;/code&gt; 、 &lt;code&gt;workflow_run&lt;/code&gt;など、信頼できないイベントによってトリガーされるワークフローは、デフォルトブランチから実行される際に読み取り専用のキャッシュアクセス権限を持つようになりました。つまり、キャッシュを復元することはできますが、保存することはできません。信頼できるワークフローは、読み書きアクセス権限を保持します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt; OAuthアプリ開発者は、8時間後に有効期限が切れるアクセストークンと、新しいアクセストークンを取得するためのリフレッシュトークンを使用することで、トークンの有効期間を制限できます。トークンの有効期限は、既存のOAuthアプリではオプトイン、新規作成アプリではデフォルト設定となっています。テストや段階的な展開のために、認証時に&lt;code&gt;scope=offline_access&lt;/code&gt;を指定して有効期限付きトークンを要求するか、アプリ登録時に有効期限を必須にすることができます。有効期限を必須にする前に、リフレッシュトークンをサポートしていないクライアントのサインインが中断されないように、すべてのクライアントを更新してリフレッシュトークンを要求、保存、使用する必要があります。この機能はパブリックプレビュー段階であり、変更される可能性があります。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt; GHESクラスタでは、Redisプライマリを、MySQLなどの他のサービスも実行しているノードから専用ノードに移動できるようになりました。これにより、Redisは専用ノードのリソースとデータボリュームを、他のサービスと共有することなく使用します。この手順では、既存のノードに新しいディスクを接続したり、外部のRedisサービスを使用したりすることはありません。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; GHES 3.23の詳細については、&lt;a href=&quot;https://docs.github.com/enterprise-server@3.23/admin/release-notes&quot;&gt;リリースノート&lt;/a&gt;をご覧いただくか、今すぐ&lt;a href=&quot;https://enterprise.github.com/releases/3.23.0/download&quot;&gt;ダウンロードしてください&lt;/a&gt;。バージョン3.23へのアップグレードで問題が発生した場合、またはこれらの新機能の使用中に問題が発生した場合は、&lt;a href=&quot;https://help.github.com/&quot;&gt;サポートチームまでお問い合わせ&lt;/a&gt;ください。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/orgs/community/discussions/214495&quot;&gt;コミュニティディスカッション&lt;/a&gt;に参加して、ご意見やご質問をお寄せください。&lt;/p&gt;
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/&quot;&gt;GitHub Enterprise Server 3.23 が一般提供開始となりました&lt;/a&gt;。この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>GitHub Copilotがクラウドセッションでのコンピュータ利用をサポートするようになりました</title><link>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/</link><pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</guid><description>&lt;p&gt;You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/&quot;&gt;GitHub Copilot now supports computer use in cloud sessions&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;GitHub Copilotを使えば、アプリケーションを自分のマシンにセットアップすることなく、クラウド上で実行、テスト、デバッグできるようになりました。&lt;/p&gt;
 &lt;p&gt; Copilotはコンピュータを使用することで、デスクトップアプリケーションと直接連携し、クラウドサンドボックス内でプリインストールされているWebブラウザを利用できます。また、これらの操作のスクリーンショットや動画を共有できるため、変更内容がどのように表示されるか、どのように動作するかを確認できます。&lt;/p&gt;
 &lt;p&gt;クラウドセッションをサポートするCopilot対応の各種プラットフォーム（GitHub Copilotアプリ、Visual Studio Code、github.com、GitHub Mobileなど）でコンピュータを利用できます。 &lt;/p&gt;
@@ -111,128 +277,4 @@
 &lt;/ul&gt;
 &lt;p&gt;まずは、 &lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/copilot/how-tos/use-copilot-agents/cloud-agent/create-automations&quot;&gt;「Copilotクラウドエージェントを使用した自動化の作成」を&lt;/a&gt;参照するか、&lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/copilot/tutorials/automate-workflows&quot;&gt;自動化できるワークフローの3つの例を&lt;/a&gt;ご覧ください。&lt;/p&gt;
 &lt;p&gt;ご質問やご意見がございましたら、&lt;a href=&quot;https://github.com/orgs/community/discussions/215594&quot;&gt;コミュニティディスカッション&lt;/a&gt;にコメントをお寄せください。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/&quot;&gt;Copilot Automations: より簡単な共有と新しいツールに関する&lt;/a&gt;記事が、 &lt;a href=&quot;https://blog.github.com&quot;&gt;GitHub Blog&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>Copilotコードレビュー：Max、Adaptive、セキュリティスキャンが一般提供開始、30%割引が新たに開始</title><link>https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/</link><pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate><category domain="changelog-type">Improvement</category><category domain="changelog-label">Copilot</category><category domain="changelog-label">Application Security</category><category domain="changelog-label">Supply Chain Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount</guid><description>&lt;p&gt;In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/&quot;&gt;Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;今回の変更履歴では、Copilot Code Reviewの5つの新機能（適応型レビュー機能、最大レビュー機能、秘密保護AIスキャンなど）が一般提供開始となりました。適応型レビュー機能を搭載した自動コードレビューが30%オフになるキャンペーンが本日より12月31日まで実施されます。&lt;/p&gt;
-&lt;p&gt;プレビュー中に保存された最大設定、適応設定、およびスキャン設定は、プレビュー機能がオフになっていた組織でも適用されるようになりました。そのため、そのような組織でのレビューでは、より多くのAIクレジットが消費される可能性があります。 &lt;/p&gt;
-&lt;h2 id=&quot;30-off-automatic-code-reviews-with-adaptive-effort-until-dec-31&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-30-off-automatic-code-reviews-with-adaptive-effort-until-dec-31&quot;&gt;&lt;/span&gt;&lt;span id=&quot;30%-off-automatic-code-reviews-with-adaptive-effort-until-dec-31&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/#30-off-automatic-code-reviews-with-adaptive-effort-until-dec-31&quot;&gt;Adaptive effortによる自動コードレビューが12月31日まで30%オフ&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;2026年12月15日から12月31日（太平洋時間）に実施される、アダプティブ・エフォートで実行されるGitHub Copilotの自動コードレビューは、通常より30%割引となります。このキャンペーンは2026年12月31日午後11時59分（太平洋時間）に終了します。&lt;/p&gt;
-&lt;p&gt;この割引は、キャンペーン期間中にアダプティブプランで実施される自動Copilotコードレビューに適用されます。自動レビューの有効化方法や時期に関わらず、割引は適用されません。手動レビュー、およびライト、バランス、マックスプランでの自動レビューは対象外です。自動レビューを有効にするよう促すメッセージは、既にCopilotプランに加入しているユーザーにのみ表示されますが、キャンペーン開​​始後に新規登録するユーザーも対象となります。&lt;/p&gt;
-&lt;p&gt;割引を受けるには、 &lt;a href=&quot;https://docs.github.com/copilot/how-tos/use-copilot-agents/request-a-code-review/configure-automatic-review&quot;&gt;自動レビューを有効&lt;/a&gt;にし、 &lt;a href=&quot;https://docs.github.com/copilot/how-tos/use-copilot-agents/use-code-review#choosing-a-review-effort-level&quot;&gt;レビューの労力レベル&lt;/a&gt;を「適応型」に設定してください。&lt;/p&gt;
-&lt;p&gt;オファーの詳細については、&lt;a href=&quot;https://gh.io/ccr-holiday-promotion-2026&quot;&gt;利用規約&lt;/a&gt;をご覧ください。 &lt;/p&gt;
-&lt;h2 id=&quot;adaptive-review-effort-is-now-generally-available&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-adaptive-review-effort-is-now-generally-available&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/#adaptive-review-effort-is-now-generally-available&quot;&gt;適応型レビュー作業が一般公開されました&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Adaptiveは、各プルリクエストに対してレビューの作業レベルを自動的に選択します。Copilotは、プルリクエストの複雑さとリスクを考慮し、Lite、Balanced、またはMaxのいずれかでレビューを行います。これまでパブリックプレビュー版として提供されていたAdaptiveは、現在一般公開されています。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt; Adaptiveは、企業、組織、またはリポジトリに設定されている最大レビュー作業量を超えるレベルを選択することはありません。&lt;/li&gt;
-&lt;li&gt;各レビューには、Adaptiveが選択した努力レベルが示されています。&lt;/li&gt;
-&lt;li&gt;レビューを依頼する際に、ご自身で作業レベルを選択することも可能です。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; 2027年1月14日、GitHubのデフォルトのレビュー作業レベルが「バランス」から「アダプティブ」に変更されます。これは、他にレベルが設定されていない場合（レビュー用に選択されたレベル、プルリクエストの以前のレビューのレベル、または個人、リポジトリ、組織、エンタープライズ設定に保存されているレベル）にのみ適用されます。「アダプティブ」は、最大レビュー作業レベルが許す限り「最大」を選択することがあり、「最大」は「ライト」や「バランス」よりも多くのAIクレジットを消費します。「バランス」を維持するには、設定でレビュー作業レベルとして「バランス」を選択してください。 &lt;/p&gt;
-&lt;h2 id=&quot;max-review-effort-now-generally-available&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-max-review-effort-now-generally-available&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/#max-review-effort-now-generally-available&quot;&gt;最大レビュー努力が一般公開されました&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;認証ロジックの変更や、複数のサービスが依存する共有ライブラリの変更など、リスクの高いプルリクエストもあります。Copilotが提供する最も徹底的なレビューはMaxです。Maxは、異なるプロバイダーのモデルに対して独立したレビューを実行し、その結果を単一のレビューに統合します。これまでパブリックプレビューとして提供されていたMaxは、現在一般公開されています。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt; Maxは各レビューでより多くの処理を行うため、LiteやBalancedよりも時間がかかり、AIクレジットも多く消費します。平均すると、レビュー1件あたり、Liteでは推定0.25米ドル、Balancedでは1.50米ドル、Maxでは10米ドルのAIクレジットが消費されます。一般的な消費量の範囲については、 &lt;a href=&quot;https://docs.github.com/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption&quot;&gt;「推定消費量」&lt;/a&gt;を参照してください。&lt;/li&gt;
-&lt;li&gt;新規プッシュの自動レビューを含む、追加レビューを行うたびに、クレジットが再度消費されます。&lt;/li&gt;
-&lt;li&gt; 「レビュー担当者」バーから、単一のプルリクエストに対して&lt;strong&gt;Maxを&lt;/strong&gt;選択してください。Maxが実行される場所は、企業、組織、またはリポジトリの最大レビュー作業量設定によって制御されます。 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;secret-protection-ai-scan-now-generally-available&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-secret-protection-ai-scan-now-generally-available&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/#secret-protection-ai-scan-now-generally-available&quot;&gt;秘密保護AIスキャンが一般提供開始&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Copilotのコードレビュー機能は、プルリクエストによって追加された行に公開されている機密情報（シークレット）をフラグ付けするため、マージ前にそれらを削除できます。パブリックプレビュー版では「シークレット検出」と呼ばれていたシークレット保護AIスキャン機能が、一般提供開始となりました。&lt;/p&gt;
-&lt;p&gt;秘密保護AIスキャンは、2種類の秘密を検出します。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;既知の形式：&lt;/strong&gt; GitHubは、GitHubのシークレットスキャンパートナーシッププログラムを通じて150以上の技術パートナーと協力し、信頼性の高いシークレット検出器を構築しています。これらの500種類以上のシークレットタイプは、正規表現などの決定論的な手法を使用してシークレットを検出します。&lt;/li&gt;
-&lt;li&gt; &lt;strong&gt;AI/MLによるシークレット検出：&lt;/strong&gt; Copilotのコードレビューは、認識可能な形式ではないシークレットも検出します。LLMとGitHubが独自に開発したシークレット検出モデルを使用して、漏洩したシークレットを見つけ出します。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;シークレット保護AIスキャンはデフォルトでは無効になっています。有効にするには、組織またはリポジトリの設定で、 &lt;strong&gt;[Copilot]&lt;/strong&gt; 、 &lt;strong&gt;[コードレビュー]&lt;/strong&gt;の順にクリックし、 &lt;strong&gt;[シークレット保護AIスキャン]&lt;/strong&gt;をオンにしてください。シークレットスキャンには&lt;a href=&quot;https://docs.github.com/billing/concepts/product-billing/github-advanced-security?utm_source=ccr-changelog-secret-protection-ai-credits-docs&amp;#x26;utm_medium=changelog#secret-protection-ai-credits&quot;&gt;、シークレット保護AIクレジット&lt;/a&gt;が使用されます。 &lt;/p&gt;
-&lt;h2 id=&quot;dependency-vulnerabilities-now-generally-available&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-dependency-vulnerabilities-now-generally-available&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/#dependency-vulnerabilities-now-generally-available&quot;&gt;依存関係の脆弱性が一般公開されました&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Copilotのコードレビューでは、プルリクエストに含まれる危険な依存関係がフラグ付けされるため、マージ前に修正できます。プルリクエストでパッケージが追加または更新されると、CopilotはGitHub Advisory DatabaseでGitHubがレビューしたアドバイザリと照合します。これまでパブリックプレビューだった依存関係の脆弱性チェック機能が、一般公開されました。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;各コメントには、勧告の内容、深刻度、および修正済みの最初のバージョン（存在する場合）が記載されています。深刻度の低い勧告は報告されません。&lt;/li&gt;
-&lt;li&gt;このスキャンは、レビューで使用されるAIクレジットに加算されます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;依存関係の脆弱性&lt;/strong&gt;チェックは、デフォルトでは無効になっています。有効にするには、組織またはリポジトリの設定で、 &lt;strong&gt;[Copilot]&lt;/strong&gt; 、 &lt;strong&gt;[コードレビュー]の&lt;/strong&gt;順にクリックし、 &lt;strong&gt;[依存関係の脆弱性チェック]&lt;/strong&gt;をオンにしてください。詳細については、 &lt;a href=&quot;https://docs.github.com/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review?utm_source=ccr-changelog-dependency-scans-docs&amp;#x26;utm_medium=changelog#configuring-dependency-scans&quot;&gt;「依存関係スキャンの設定」を&lt;/a&gt;参照してください。 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;license-compliance-now-generally-available&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-license-compliance-now-generally-available&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/#license-compliance-now-generally-available&quot;&gt;ライセンスコンプライアンスが一般公開されました&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;プルリクエストによってパッケージが追加または更新されると、Copilotはパッケージのライセンスを、一般的に許可されているオープンソースライセンスの組み込みセットと照合し、ライセンスがそのセットに含まれていない場合はコメントを表示します。これまでパブリックプレビューとして提供されていたライセンス準拠機能が、一般提供開始となりました。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;このスキャンでは、企業のライセンスポリシーは使用されません。ライセンスポリシーを適用するには、 &lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/code-security/concepts/supply-chain-security/open-source-license-compliance?utm_source=ccr-changelog-license-compliance-docs&amp;#x26;utm_medium=changelog&quot;&gt;オープンソースライセンスコンプライアンスを&lt;/a&gt;ご利用ください。&lt;/li&gt;
-&lt;li&gt;このスキャンは、レビューで使用されるAIクレジットに加算されます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;ライセンスコンプライアンス&lt;/strong&gt;はデフォルトでは無効になっています。有効にするには、組織またはリポジトリの設定で、 &lt;strong&gt;[Copilot]&lt;/strong&gt; 、 &lt;strong&gt;[コードレビュー]&lt;/strong&gt;の順にクリックし、 &lt;strong&gt;[ライセンスコンプライアンス]&lt;/strong&gt;をオンにしてください。詳細については、「 &lt;a href=&quot;https://docs.github.com/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review?utm_source=ccr-changelog-dependency-scans-docs&amp;#x26;utm_medium=changelog#configuring-dependency-scans&quot;&gt;依存関係スキャン&lt;/a&gt;の設定」を参照してください。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;ご質問やご意見がございましたら、&lt;a href=&quot;https://github.com/orgs/community/discussions/215301&quot;&gt;コミュニティディスカッション&lt;/a&gt;にコメントをお寄せください。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/&quot;&gt;Copilot コードレビュー: Max、Adaptive、セキュリティスキャンが一般提供開始、30% オフの割引が新た&lt;/a&gt;に登場 は、 &lt;a href=&quot;https://blog.github.com&quot;&gt;GitHub Blog&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>GitHub Noodlesはテクニカルプレビュー版です</title><link>https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/</link><pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Collaboration Tools</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview</guid><description>&lt;p&gt;GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/&quot;&gt;GitHub Noodles is in technical preview&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;GitHubは、コミット、プルリクエスト、レビュー、チェックといった機能を通じて、コードの記録システムとしての地位を確立した。これらの基本的な機能によって、チームはソフトウェアに対する信頼を共有できるようになった。&lt;/p&gt;
-&lt;p&gt;今や人間とエージェントは、機械並みのスピードでソフトウェアを並行して開発している。チームはアイデアを探求し、構築、検証、学習を高速な並列ループで繰り返し、何が決定され、なぜ決定されたのかを知ることがこれまで以上に重要になっている。こうした変化には、人々とエージェントが最初から作業の全体像を共有できる、新しいコラボレーション手段が求められる。&lt;/p&gt;
-&lt;p&gt; GitHub Noodlesをご紹介します。現在、招待制のテクニカルプレビュー版として公開中です。Noodleとは、人間とコーディングエージェントが共同作業を行うためにGitHub上に構築された、生きたワークスペースです。メモ、プロトタイプ、ホワイトボード、決定事項、チェックリストなどがリポジトリのすぐそばに表示されるため、あらゆる決定事項にその根拠が反映され、ループごとに前回よりもスマートな開発プロセスが展開されます。&lt;/p&gt;
-&lt;h2 id=&quot;inside-a-noodle&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-inside-a-noodle&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/#inside-a-noodle&quot;&gt;麺の中&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;意思決定を第一級の基本要素として扱う：&lt;/strong&gt;チームは毎週重要な意思決定を行いますが、それらの決定はチャットスレッドや古いドキュメントの中に埋もれてしまい、同じ議論が再び繰り返されることになります。Noodleでは、それぞれの決定が計画やプロトタイプのすぐ隣に、担当者、期限、そしてその根拠とともに表示されます。新しいチームメンバーやコーディング担当者が後から参加しても、決定内容は明確かつ確定した状態で維持されます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;クリック可能なHTMLプロトタイプ：&lt;/strong&gt;計画書と併せてインタラクティブなプロトタイプを作成して共有することで、チームメンバーや関係者が本番コードを書く前にアイデアをテストできます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;共有Markdownページ：&lt;/strong&gt;最初は非公開で作成し、準備ができたら共有し、チームやエージェントと連携しながらインラインコメントで要件を洗練させることができます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;チェックリストとGitHubイシュー：&lt;/strong&gt;承認された計画をチームメンバーやエージェント向けのタスクに分割し、各項目をGitHubイシューに変換して、マージされたプルリクエストまでの作業を追跡します。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;落書きホワイトボード：&lt;/strong&gt;仕様書やプロトタイプのすぐ横に、流れや図を視覚的にスケッチできます。 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;use-agents-with-noodles&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-use-agents-with-noodles&quot;&gt;&lt;/span&gt;&lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/#use-agents-with-noodles&quot;&gt;ヌードルと一緒にエージェントを使用する&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;ブラウザ上で：&lt;/strong&gt; NoodlesのGitHub Copilotを使用して、チームとページの作成、レビュー、改善を行うことができます。エージェントは要件、記録された決定事項、承認されたプロトタイプを閲覧し、計画をチェックリストに分解するのに役立ちます。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;ローカルコーディングエージェントを使用する場合：&lt;/strong&gt;モデルコンテキストプロトコル（MCP）サーバー、ツール、スキルを含むNoodlesプラグインを介してエージェントを接続します。エージェントはワークスペースを読み取り、タスクを取得し、Noodleに進捗状況を更新できます。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;availability&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-availability&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/#availability&quot;&gt;可用性&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;ご自身でアクセスを希望される場合は、&lt;a href=&quot;https://github.com/github_noodles_waitlist&quot;&gt;ウェイティングリストにご登録ください&lt;/a&gt;。組織のオーナー様は、所属組織のアクセスを申請できます。ウェイティングリストへの登録は、アクセスを保証するものではありません。承認された場合は、メールにてご連絡いたします。&lt;/p&gt;
-&lt;p&gt; NoodlesのCopilot機能はGitHub AIクレジットを消費するため、AIクレジットが有効になっている&lt;a href=&quot;https://github.com/features/copilot/plans&quot;&gt;GitHub Copilotプランが&lt;/a&gt;別途必要になる場合があります。GitHub Noodlesの詳細については、&lt;a href=&quot;https://docs.github.com/github-noodles&quot;&gt;ドキュメント&lt;/a&gt;をご覧ください。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/&quot;&gt;GitHub Noodles がテクニカルプレビュー版として&lt;/a&gt;公開されました。この記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>クラウド上でCopilotを使用して構築およびテストを行うための新しい方法</title><link>https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/</link><pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Copilot</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</guid><description>&lt;p&gt;You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot&apos;…&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/&quot;&gt;New ways to build and test with Copilot in the cloud&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;クラウドサンドボックスで実行されているGitHub Copilotエージェントセッションを、より直接的に操作できるようになりました。ファイルシステムへのアクセス、ターミナル、ポートフォワーディング、およびTailscale接続を利用することで、Copilotの環境を検査したり、動作をテストしたり、必要な内部リソースへのアクセス権を付与したりできます。&lt;/p&gt;
-&lt;p&gt;これらの機能は一般提供が開始され、エージェントをローカルで使用した場合と同様の可視性と制御性が向上しました。 &lt;/p&gt;
-&lt;h2 id=&quot;browse-upload-and-download-files&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-browse-upload-and-download-files&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/#browse-upload-and-download-files&quot;&gt;ファイルの閲覧、アップロード、ダウンロード&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;これで、Copilotのクラウドサンドボックス内のファイルシステムに完全にアクセスできるようになりました。ファイルブラウザを使用して環境内のファイルを表示したり、Copilotが処理するファイルをアップロードしたり、Copilotの処理結果を自分のデバイスにダウンロードしたりできます。&lt;/p&gt;
-&lt;p&gt;セッションを確認したり、追加の入力ファイルを提供したり、Copilotが生成したファイルをローカルにチェックアウトすることなく取得したりする際に、環境の状態を検査できます。&lt;/p&gt;
-&lt;p&gt;ファイルブラウザは、GitHub Copilotアプリ、Visual Studio Code、およびgithub.comで利用できます。 &lt;/p&gt;
-&lt;h2 id=&quot;open-a-terminal-in-copilots-environment&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-open-a-terminal-in-copilot-s-environment&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/#open-a-terminal-in-copilots-environment&quot;&gt;Copilotの環境でターミナルを開きます。&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt; &lt;/h2&gt;
-&lt;p&gt;&lt;video src=&quot;https://blog.github.com/media/changelog/new-ways-to-build-and-test-with-copilot-in-the-cloud/terminalinweb.mp4#t=0.001&quot; aria-label=&quot;Opening the workbench terminal in a Copilot cloud session on github.com&quot; controls muted loop playsinline preload=&quot;metadata&quot; data-autoplay=&quot;&quot;&gt;&lt;/video&gt;&lt;/p&gt;
-&lt;p&gt; Copilotクラウドサンドボックス内でターミナルを直接開いて、コマンドの実行、変更のテスト、およびCopilotが動作しているのと同じ環境での問題調査を行うことができるようになりました。&lt;/p&gt;
-&lt;p&gt;例えば、テストコマンドを自分で実行し、その出力を調べて、得られた情報をもとにCopilotの次のステップを決定できます。障害を調査するために、自分のマシン上に環境を再現する必要はありません。&lt;/p&gt;
-&lt;p&gt;始めるには：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt; &lt;strong&gt;github.com&lt;/strong&gt; : エージェントセッションから、 &lt;strong&gt;[ワークベンチを開く]&lt;/strong&gt;ボタンをクリックし、 &lt;strong&gt;[新しいワークベンチ] タブ&lt;/strong&gt;、 &lt;strong&gt;[ターミナル] を&lt;/strong&gt;クリックします。&lt;/li&gt;
-&lt;li&gt; &lt;strong&gt;GitHub Mobile&lt;/strong&gt; : エージェント セッションから、 &lt;strong&gt;...&lt;/strong&gt;ボタンをタップし、次に&lt;strong&gt;ターミナル&lt;/strong&gt;をタップします。&lt;/li&gt;
-&lt;li&gt; &lt;strong&gt;GitHub Copilot アプリ&lt;/strong&gt;: クラウド セッションから、 &lt;strong&gt;Toggle パネル&lt;/strong&gt;でサイド パネルを開き、&lt;strong&gt;ターミナル&lt;/strong&gt;をクリックします。 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;test-running-web-apps-from-your-own-device&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-test-running-web-apps-from-your-own-device&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/#test-running-web-apps-from-your-own-device&quot;&gt;自分のデバイスからウェブアプリを実行してテストする&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;&lt;img src=&quot;https://blog.github.com/media/changelog/new-ways-to-build-and-test-with-copilot-in-the-cloud/port-forwarding.png&quot; alt=&quot;それを構築したCopilotセッションの隣で実行されているPongゲーム&quot;&gt;&lt;/p&gt;
-&lt;p&gt;ポートフォワーディングを使用すると、Copilotのクラウドサンドボックスで実行されているWebアプリケーションやAPIに、自分のデバイスからアクセスできます。ステージング環境にデプロイしたり、コードをローカルでチェックアウトしたりすることなく、自分で変更を試してCopilotにフィードバックを提供できます。&lt;/p&gt;
-&lt;p&gt; Copilotにポートを開放するように依頼するか、対応クライアントのポートフォワーディング機能を使用してください。サンドボックス内で実行されているアプリケーションのURLが返されます。そのURLをブラウザで開いて、アプリケーションを操作し、動作を確認してください。&lt;/p&gt;
-&lt;p&gt;このURLは非公開です。GitHubアカウントでログインした後、あなただけが開くことができます。&lt;/p&gt;
-&lt;p&gt;ポートフォワーディングは、Copilotアプリ、Visual Studio Code、github.com、およびGitHub Mobileのクラウドセッションで機能します。Copilotアプリとgithub.comには、ポートフォワーディングの設定とポートの表示を行うためのコントロールも用意されています。&lt;/p&gt;
-&lt;p&gt;ポートフォワーディング機能は、12月に段階的にすべてのCopilotプランに展開されます。これには、データレジデンシー付きのGitHub Enterprise Cloudを使用している企業も含まれます。 &lt;/p&gt;
-&lt;h2 id=&quot;connect-copilot-to-your-tailscale-private-network&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-connect-copilot-to-your-tailscale-private-network&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/#connect-copilot-to-your-tailscale-private-network&quot;&gt;CopilotをTailscaleプライベートネットワークに接続する&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;CopilotクラウドセッションをTailscaleのプライベートネットワークに接続することで、エージェントがプライベートパッケージレジストリやステージング環境などの内部リソースにアクセスできるようになりました。&lt;/p&gt;
-&lt;p&gt;接続を設定するには、リポジトリに&lt;code&gt;COPILOT_TAILSCALE_AUTH_KEY&lt;/code&gt; Agents シークレットを追加します。組織レベルでシークレットを設定し、選択したリポジトリに適用することもできます。&lt;/p&gt;
-&lt;p&gt; Tailscaleの権限設定を使用すると、エージェントセッションがアクセスできるネットワークリソースを正確に制御できます。これにより、Copilotはタスクに必要なサービスにアクセスできるようになり、アクセス範囲を選択したリソースに限定できます。&lt;/p&gt;
-&lt;h2 id=&quot;get-started&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-get-started&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/#get-started&quot;&gt;さあ始めましょう&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;クラウドサンドボックス内でCopilotエージェントセッションを開始して、ファイルの検査、ターミナルの起動、またはアプリケーションのテストを行います。&lt;/p&gt;
-&lt;p&gt;ご質問やご意見がございましたら、 &lt;a href=&quot;https://github.com/orgs/community/discussions/215299&quot;&gt;GitHubコミュニティのディスカッション&lt;/a&gt;にコメントをお寄せください。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/&quot;&gt;クラウド上でCopilotを使用して構築およびテストを行う新しい方法の&lt;/a&gt;記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>REST APIを使用してDependabotのバージョン更新をトリガーする</title><link>https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/</link><pubDate>Tue, 15 Dec 2026 14:31:48 +0000</pubDate><category domain="changelog-type">Release</category><category domain="changelog-label">Supply Chain Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga</guid><description>&lt;p&gt;You can now trigger Dependabot version updates using the REST API, including:&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/&quot;&gt;Trigger Dependabot version updates with the REST API&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;REST APIを使用してDependabotのバージョン更新をトリガーできるようになりました。対象となるバージョンは以下のとおりです。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt; &lt;code&gt;dependabot.yml&lt;/code&gt;ファイルから、パッケージのエコシステム、対象とするディレクトリ、およびオプションでターゲットブランチによって識別されるエントリを 1 つトリガーします。&lt;/li&gt;
-&lt;li&gt;複数のエコシステムからなるグループをトリガーすることで、そのグループ内のすべてのエントリが同時に実行され、グループ全体のプルリクエストが更新されます。&lt;/li&gt;
-&lt;li&gt;各ジョブのステータスと、ジョブが開いたプルリクエストを、ジョブが完了するまで確認する。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;リクエストはアカウントごと、リポジトリごとにレート制限が設けられていますのでご注意ください。リクエストの詳細とレスポンスについては、 &lt;a href=&quot;https://docs.github.com/rest/dependabot/updates&quot;&gt;Dependabotアップデート用のREST APIエンドポイントを&lt;/a&gt;参照してください。&lt;/p&gt;
-&lt;p&gt; REST API を介したバージョン更新のトリガーは、github.com のすべての GitHub プランで一般提供されており、GitHub Enterprise Server 3.25 で利用可能になります。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.com/dependabot/dependabot-core/issues/2201&quot;&gt;API を介したアップデートのトリガーに関するご意見は、Dependabot コミュニティのディスカッション&lt;/a&gt;で共有してください。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/&quot;&gt;REST API を使用して Dependabot のバージョン更新をトリガーする という&lt;/a&gt;記事が&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>npmがバイパス2FAトークンを使用した直接公開を終了</title><link>https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/</link><pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate><category domain="changelog-type">Retired</category><category domain="changelog-label">Supply Chain Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</guid><description>&lt;p&gt;npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir…&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/&quot;&gt;npm to end direct publishing with bypass-2FA tokens&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;npmは、2要素認証（2FA）を回避する細分化アクセストークン（GAT）を使用した直接公開を&lt;strong&gt;2027年2月28日&lt;/strong&gt;に終了することを目標としています。この変更が有効になると、npmは直接公開アクセス権限を持つすべての2FA回避型GATを自動的に無効化します。&lt;/p&gt;
-&lt;p&gt;ワークフローでこれらのトークンのいずれかを使用している場合は、CIから直接公開を継続するために、&lt;a href=&quot;https://docs.npmjs.com/trusted-publishers&quot;&gt;信頼できる公開&lt;/a&gt;に切り替えてください。または、ワークフローで新しいバイパス2FA GATを使用して&lt;a href=&quot;https://docs.npmjs.com/staged-publishing&quot;&gt;段階的な公開を行う&lt;/a&gt;こともできます。この場合、メンテナーが2FAを使用して各リリースを承認します。2FAを使用した直接公開も引き続き利用可能です。&lt;/p&gt;
-&lt;p&gt;ステージングおよび信頼できる公開に関する計画された改善点や、移行を阻害する要因については&lt;a href=&quot;https://github.com/orgs/community/discussions/215216&quot;&gt;、GitHub Community の npm 移行ロードマップを&lt;/a&gt;参照してください。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/&quot;&gt;npm が bypass-2FA トークンを使用した直接公開を終了するという&lt;/a&gt;記事が&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>パッケージファイアウォールがPythonパッケージをサポートするようになりました</title><link>https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/</link><pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate><category domain="changelog-type">Improvement</category><category domain="changelog-label">Supply Chain Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</guid><description>&lt;p&gt;GitHub package firewall now checks Python packages pulled from PyPI against your enterprise&apos;s policy, extending the protection that previously covered only npm packages.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/&quot;&gt;Package firewall now supports Python packages&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;GitHubパッケージファイアウォールは、PyPIから取得したPythonパッケージを企業のポリシーに照らし合わせてチェックするようになり、これまでnpmパッケージのみを対象としていた保護範囲を拡張しました。&lt;/p&gt;
-&lt;p&gt;以前は、公開されているPyPIレジストリからPythonの依存関係をインストールするチームは、たとえ既にnpmインストールを保護するためにパッケージファイアウォールを使用していたとしても、それらのインストールにパッケージファイアウォールのセキュリティポリシーを適用する方法がありませんでした。しかし、今ではPythonパッケージマネージャーを企業のパッケージファイアウォールエンドポイントに指定することで、そのエンドポイントを経由して取得されるすべてのパッケージがインストール前にチェックされるようになりました。&lt;/p&gt;
-&lt;p&gt; Pythonパッケージのサポートにより、以下のことが可能になります。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;既知のマルウェアに関する勧告が出ているパッケージをブロックする。&lt;/li&gt;
-&lt;li&gt;指定した深刻度以上の脆弱性を持つパッケージをブロックします。&lt;/li&gt;
-&lt;li&gt;インストール前にパッケージの最低使用期間を設定してください。&lt;/li&gt;
-&lt;li&gt;ブロック認証のダウングレード。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;ポリシーに違反するパッケージは自動的にブロックされます。npmと同様に、エンタープライズ管理者は特定のパッケージを許可またはブロックしたり、エンタープライズ設定から例外リクエストを確認したりできます。&lt;/p&gt;
-&lt;p&gt;パッケージファイアウォールのPythonパッケージサポートは、データレジデンシーを含め、GitHub Enterprise Cloud向けにパブリックプレビュー版として提供されており、プレビュー期間中は無料で利用できます。設定方法については&lt;a href=&quot;https://docs.github.com/enterprise-cloud@latest/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall&quot;&gt;、「GitHubパッケージファイアウォールによるエンドポイントの保護」&lt;/a&gt;をご覧ください。&lt;/p&gt;
-&lt;p&gt; &lt;a href=&quot;https://github.com/orgs/community/discussions/210809&quot;&gt;GitHubコミュニティ&lt;/a&gt;で議論に参加しましょう。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/&quot;&gt;パッケージファイアウォールがPythonパッケージをサポートするようになりました、&lt;/a&gt;という記事が&lt;a href=&quot;https://blog.github.com&quot;&gt;GitHubブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item></channel></rss>
+&lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/&quot;&gt;Copilot Automations: より簡単な共有と新しいツールに関する&lt;/a&gt;記事が、 &lt;a href=&quot;https://blog.github.com&quot;&gt;GitHub Blog&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item></channel></rss>
