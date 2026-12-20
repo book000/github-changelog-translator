@@ -67,7 +67,7 @@
 &lt;p&gt; Gemini Helium がどのように役立っているか&lt;a href=&quot;https://github.com/orgs/community/discussions/categories/copilot-conversations&quot;&gt;、GitHub Community の Copilot ディスカッション&lt;/a&gt;でぜひお聞かせください。対応モデルの全リストについては、 &lt;a href=&quot;https://docs.github.com/copilot/reference/ai-models/supported-models&quot;&gt;GitHub Copilot でサポートされている AI モデルを&lt;/a&gt;ご覧ください。&lt;/p&gt;
 &lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/&quot;&gt;GitHub Copilot の Gemini Helium に関する&lt;/a&gt;記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>AI Scanは、脆弱な暗号化と古典的な暗号化に関する警告を追加します。</title><link>https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/</link><pubDate>Fri, 18 Dec 2026 13:37:18 +0000</pubDate><category domain="changelog-type">Improvement</category><category domain="changelog-label">Application Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ</guid><description>&lt;p&gt;You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/&quot;&gt;AI Scan adds alerts for weak and classical cryptography&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;GitHubのコードスキャン機能でAI Scan for Repositoryを使用することで、脆弱な暗号化を検出し、ポスト量子暗号（PQC）への移行に備えることができるようになりました。&lt;/p&gt;
-&lt;p&gt;複数のリポジトリにわたる暗号化技術をレビューする場合、アルゴリズム名を検索することで、それらがどこに登場しているかはわかりますが、接続のセキュリティ確保、署名の検証、テストの実行などに使用されているかどうかはわかりません。&lt;/p&gt;
+&lt;p&gt;複数のリポジトリにわたる暗号化技術をレビューする場合、アルゴリズム名を検索すると、それらがどこに登場しているかはわかりますが、接続のセキュリティ確保、署名の検証、テストの実行などに使用されているかどうかはわかりません。&lt;/p&gt;
 &lt;p&gt; AIスキャンは、選択された用途をフラグ付けします。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;暗号化が脆弱な&lt;/strong&gt;ため、交換するか、より安全な設定に変更する必要があるかもしれません。&lt;/li&gt;
@@ -100,7 +100,7 @@
 &lt;h3 id=&quot;important-notes&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-important-notes&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/#important-notes&quot;&gt;重要な注意事項&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;対象範囲には、企業、組織、およびユーザーに関するレポートが含まれ、1日レポートと28日レポートの両方に対応しています。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;過去の日付については修正されていません。&lt;/strong&gt; 2026年9月中旬頃から2026年12月10日までの報告には、重複カウントがまだ含まれています。これらの日付が解消されるまでは、28日間の報告、週次および月次の合計値には、過去のカウントと修正後のカウントが混在します。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;以前の日付のデータは修正されていません。&lt;/strong&gt; 2026年9月中旬頃から2026年12月10日までの報告には、重複カウントがまだ含まれています。これらの日付のデータが期限切れになるまでは、28日間の報告、週次および月次の合計値には、以前のカウントと修正後のカウントが混在します。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;課金には影響ありません。&lt;/strong&gt;これは、利用状況の計測方法のみを変更するものです。&lt;/li&gt;
 &lt;li&gt;企業オーナー、企業請求管理者、組織オーナー、および&lt;code&gt;View Enterprise Copilot Metrics&lt;/code&gt;または&lt;code&gt;View Organization Copilot Metrics&lt;/code&gt;権限を付与するカスタムロールを持つユーザーは、これらのレポートにアクセスできます。コパイロット使用状況メトリクスポリシーが有効になっている必要があります。&lt;/li&gt;
 &lt;/ul&gt;
