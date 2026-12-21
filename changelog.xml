@@ -67,7 +67,7 @@
 &lt;p&gt; Gemini Helium がどのように役立っているか&lt;a href=&quot;https://github.com/orgs/community/discussions/categories/copilot-conversations&quot;&gt;、GitHub Community の Copilot ディスカッション&lt;/a&gt;でぜひお聞かせください。対応モデルの全リストについては、 &lt;a href=&quot;https://docs.github.com/copilot/reference/ai-models/supported-models&quot;&gt;GitHub Copilot でサポートされている AI モデルを&lt;/a&gt;ご覧ください。&lt;/p&gt;
 &lt;p&gt; &lt;a href=&quot;https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/&quot;&gt;GitHub Copilot の Gemini Helium に関する&lt;/a&gt;記事は&lt;a href=&quot;https://blog.github.com&quot;&gt;、GitHub ブログ&lt;/a&gt;に最初に掲載されました。&lt;/p&gt;</content:encoded></item><item><title>AI Scanは、脆弱な暗号化と古典的な暗号化に関する警告を追加します。</title><link>https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/</link><pubDate>Fri, 18 Dec 2026 13:37:18 +0000</pubDate><category domain="changelog-type">Improvement</category><category domain="changelog-label">Application Security</category><guid isPermaLink="false">https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ</guid><description>&lt;p&gt;You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/&quot;&gt;AI Scan adds alerts for weak and classical cryptography&lt;/a&gt; appeared first on &lt;a href=&quot;https://blog.github.com&quot;&gt;The GitHub Blog&lt;/a&gt;.&lt;/p&gt;</description><content:encoded>&lt;p&gt;GitHubのコードスキャン機能でAI Scan for Repositoryを使用することで、脆弱な暗号化を検出し、ポスト量子暗号（PQC）への移行に備えることができるようになりました。&lt;/p&gt;
-&lt;p&gt;複数のリポジトリにわたる暗号化技術をレビューする場合、アルゴリズム名を検索すると、それらがどこに登場しているかはわかりますが、接続のセキュリティ確保、署名の検証、テストの実行などに使用されているかどうかはわかりません。&lt;/p&gt;
+&lt;p&gt;複数のリポジトリにわたる暗号化技術をレビューする場合、アルゴリズム名を検索することで、それらがどこに登場しているかはわかりますが、接続のセキュリティ確保、署名の検証、テストの実行などに使用されているかどうかはわかりません。&lt;/p&gt;
 &lt;p&gt; AIスキャンは、選択された用途をフラグ付けします。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;暗号化が脆弱な&lt;/strong&gt;ため、交換するか、より安全な設定に変更する必要があるかもしれません。&lt;/li&gt;
@@ -158,7 +158,7 @@
 &lt;ul&gt;
 &lt;li&gt;クラウド上のCopilotは、ドットファイルリポジトリから&lt;code&gt;.copilot&lt;/code&gt;ディレクトリを読み取ります。このリポジトリは、Codespacesのドットファイルですでに使用しているものと同じリポジトリです。&lt;/li&gt;
 &lt;li&gt;個人のスキル、カスタムエージェント、およびカスタム指示は、ローカルの&lt;code&gt;.copilot&lt;/code&gt;ディレクトリと同じフォルダ構造に従います。&lt;/li&gt;
-&lt;li&gt;個人のスキルとカスタムエージェントは、&lt;a href=&quot;https://github.com/copilot/customize?tab=installed&quot;&gt;カスタマイズページ&lt;/a&gt;の「&lt;strong&gt;インストール済み」&lt;/strong&gt;タブに表示されます。カスタムエージェントは、github.com からクラウドセッションを開始した際に、エージェント選択画面にも表示されます。&lt;/li&gt;
+&lt;li&gt;個人のスキルとカスタムエージェントは、&lt;a href=&quot;https://github.com/copilot/customize?tab=installed&quot;&gt;カスタマイズページ&lt;/a&gt;の&lt;strong&gt;「インストール済み」&lt;/strong&gt;タブに表示されます。カスタムエージェントは、github.com からクラウドセッションを開始した際に、エージェント選択画面にも表示されます。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&quot;to-get-started&quot; tabindex=&quot;-1&quot;&gt;&lt;span id=&quot;h-to-get-started&quot;&gt;&lt;/span&gt; &lt;a class=&quot;heading-link&quot; href=&quot;https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/#to-get-started&quot;&gt;始めるには&lt;span class=&quot;heading-link-symbol&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
 &lt;ol&gt;
